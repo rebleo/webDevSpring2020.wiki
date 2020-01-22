@@ -3,7 +3,7 @@
 * What is the Web?
 * Intro to HTML
 
-###### Assignment For Thursday:
+###### Assignment for Wednesday:
 * Sign up for Github + [email me](rebleo@nyu.edu) your username from the address you intend to check in this class.
 * Download [Node.js](https://nodejs.org/en/download/) + install it on yr machine.
 
@@ -11,7 +11,7 @@
 ##### Class 02 - Wednesday January 29
 * Web Dev Workflow Overview
 
-
+###### Assignment for Monday:
 1. Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972 (30 min)
 
 ###### Student Work:
