@@ -1,6 +1,5 @@
 ##### Class 01 - Monday January 27
-* Introductions
-* Intro to Course - Syllabus review
+* Introduction to class
 * What is the Web?
 * Web Dev Workflow Overview
 * Intro to HTML
