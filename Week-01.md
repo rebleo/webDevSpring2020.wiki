@@ -7,7 +7,6 @@
 ###### Assignment For Thursday:
 * Sign up for Github + [email me](rebleo@nyu.edu) your username from the address you intend to check in this class.
 
-***
 ##### Class 02 - Wednesday January 29
 
 ***
