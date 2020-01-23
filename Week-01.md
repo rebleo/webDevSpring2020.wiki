@@ -7,7 +7,7 @@
 1. Sign up for Github + email me - rebleo@nyu.edu - your username from the address you intend to check in this class. Make sure to respond to my request to collaborate.
 2. Download + install a text editor 
 3. Download + install Google Chrome.
-4. Add the above two tools to yr local UI
+* Add the above two tools to yr local UI
   * Wndws OS - this could be a shortcut on yr Desktop
   * Mac OS - this is likely yr "Doc" bar. 
 
