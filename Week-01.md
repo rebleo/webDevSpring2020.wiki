@@ -15,7 +15,7 @@
 ***
 ##### Class 02 - Wednesday January 29
 * Intro to Unix + the Command Line
-* Running a local HTTP server w/ the command line
+  * Command line exercise
 
 ###### Assignment for Monday:
 1. Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972 (30 min)
