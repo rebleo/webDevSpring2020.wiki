@@ -1,7 +1,9 @@
 ##### Class 01 - Monday January 27
-* Introduction to class
-* What is the Web?
-* Intro to HTML
+* Intro to Course
+* What is the web?
+* Intro to GitHub + text editors
+
+###### In Class Exercise: Github - class repo + wiki, and Creating Yr Local Workspace
 
 ###### Assignment for Wednesday:
 1. Sign up for Github + email me - rebleo@nyu.edu - your username from the address you intend to check in this class. Make sure to respond to my request to collaborate.
