@@ -3,7 +3,7 @@
 * What is the web?
 * Intro to GitHub + text editors
   * In Class Exercise: Github - class repo + wiki, and Creating Yr Local Workspace
-###### [Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week01/week01.md)
+###### [Week 01 Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week01/week01.md)
 ###### Assignment for Wednesday:
 1. Sign up for Github + email me - rebleo@nyu.edu - your username from the address you intend to check in this class. Make sure to respond to my request to collaborate.
 2. Download + install a text editor 
