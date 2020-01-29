@@ -1,24 +1,36 @@
 ##### Students
-Joel
+✩ Joel
 
-Clare
+✩ Clare
 
-Alex
+✩ Erin
 
-Matt
+✩ Gregoire 
 
-Joan
+✩ Alex
 
-Morgan
+✩ Shakthi
 
-Julia Yumi
+✩ Matt
 
-Thomas
+✩ Joan
 
-Josephine
+✩ MJ
 
-Yuchen
+✩ Julia 
 
-Aadi
+✩ Thomas
 
-Ty Ethan Jon
+✩ Josephine
+
+✩ Yuchen
+
+✩ Zuhao
+
+✩ Curtis
+
+✩ Aadi
+
+✩ Neha
+
+✩ Ty
