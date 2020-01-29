@@ -17,7 +17,7 @@
 * Intro to Unix + the Command Line
   * Command line exercise
 * Intro to HTML
-
+###### [Code + resources from class](https://github.com/rebleo/webDevSpring2020/tree/master/week01)
 ###### Assignment for Monday:
 1. Reading: (Watch) [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972 (30 min)
 2. In a word processing software your comfortable with - write a response to the “text.” Do not simply summarize what you saw, instead tell us your thoughts. Did a moment jump out at or resonate with you? Did you disagree with something? Did it make you think of something you hadn’t thought previously? Be prepared to talk about your ideas with your class mates next week. 
