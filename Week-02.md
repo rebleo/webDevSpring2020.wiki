@@ -6,6 +6,7 @@
   * <img>
   * hyper linking
   
+  
 ##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 
 ###### Assignment for Wednesday:
