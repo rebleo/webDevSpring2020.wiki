@@ -2,7 +2,7 @@
 * Discuss Ways of Seeing reading
 * Intro to Github + Github Pages
 * Running a local HTTP server w/ the command line
-##### HTML + Unix Resources(https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
+##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 
 ###### Assignment for Wednesday:
 * 
