@@ -24,5 +24,9 @@
 3. Using the sample HTML - create a webpage to contain yr written response.
 4. Inside the < body > tags - cut + paste your reflections from step 2. Use paragraph tags to separate your written paragraphs. Take a screenshot of your raw HTML in the text editor + a shot of your HTML in the browser.
 5. Upload your screenshots to literally anywhere on the web. Make sure to open your image in a new tab. Link to the resulting url, in order to post the image of your work by your name below before 6pm on Sunday Feb 2.
+6. Post links by your with your name below.
 ###### Student Work:
 * Rebecca - [My HMTL](https://twitter.com/rebeccaleopold/status/1169642845931745280/photo/1) + [my webpage](https://twitter.com/rebeccaleopold/status/1169713643652636672/photo/1)
+* student 1
+* stdnt 2
+* stndt 3
