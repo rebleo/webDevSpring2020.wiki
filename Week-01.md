@@ -30,4 +30,4 @@
 * MJ - [My HTML and Webpage](https://docs.google.com/document/d/1WzD_LuAMv_UDH5ng_7XQ0Qmd8BocHf-HIrEXnxnbYEU/edit)
 * Joan - [My HTML & Webpage](https://docs.google.com/document/d/1ZSapC6us7z8w-ePALEHrrdVYbZZ2_lpjoBZZ_TcHPXY/edit?usp=sharing)
 * stndt 3
-* Josephine - [My HTML] (https://docs.google.com/document/d/177HQBR6YE1HPRMNDW_OaELsXLcH5QsoS0G70bxcebDE/edit?usp=sharing) + [My Webpage](https://docs.google.com/document/d/1P_rHtSnmFIN-SdLva0d6UBHJ_PwED6IAVqu59JEm-pY/edit?usp=sharing)
+* Josephine - [My HTML](https://docs.google.com/document/d/177HQBR6YE1HPRMNDW_OaELsXLcH5QsoS0G70bxcebDE/edit?usp=sharing) + [My Webpage](https://docs.google.com/document/d/1P_rHtSnmFIN-SdLva0d6UBHJ_PwED6IAVqu59JEm-pY/edit?usp=sharing)
