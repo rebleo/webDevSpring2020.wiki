@@ -31,4 +31,4 @@
 * Joan - [My HTML & Webpage](https://docs.google.com/document/d/1ZSapC6us7z8w-ePALEHrrdVYbZZ2_lpjoBZZ_TcHPXY/edit?usp=sharing)
 * stndt 3
 * Josephine - [My HTML](https://docs.google.com/document/d/177HQBR6YE1HPRMNDW_OaELsXLcH5QsoS0G70bxcebDE/edit?usp=sharing) + [My Webpage](https://docs.google.com/document/d/1P_rHtSnmFIN-SdLva0d6UBHJ_PwED6IAVqu59JEm-pY/edit?usp=sharing)
-* Julia - [my html + webpage](https://sites.google.com/nyu.edu/juliakim/assignments/web-development/ways-of-seeing-response) 
+* Julia - [my html + webpage](https://sites.google.com/nyu.edu/juliakim/text-responses/web-development/ways-of-seeing-response) 
