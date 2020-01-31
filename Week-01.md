@@ -32,4 +32,4 @@
 * stndt 3
 * Josephine - [My HTML](https://docs.google.com/document/d/177HQBR6YE1HPRMNDW_OaELsXLcH5QsoS0G70bxcebDE/edit?usp=sharing) + [My Webpage](https://docs.google.com/document/d/1P_rHtSnmFIN-SdLva0d6UBHJ_PwED6IAVqu59JEm-pY/edit?usp=sharing)
 * Julia - [my html + webpage](https://sites.google.com/nyu.edu/juliakim/text-responses/web-development/ways-of-seeing-response) 
-* Neha - [my HTML and Webpage!] (https://docs.google.com/document/d/1MvPt4ZZB1jH7M9H1UmpnFyeDuTUsksitMFwVMBSw6xg/edit?usp=sharing)
+* Neha - [my html and webpage!](https://docs.google.com/document/d/1MvPt4ZZB1jH7M9H1UmpnFyeDuTUsksitMFwVMBSw6xg/edit?usp=sharing)
