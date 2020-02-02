@@ -38,5 +38,5 @@
 * Shakthi - [My HTML & Webpage](https://twitter.com/ShakthiShrree/status/1224048187083759622)
 * Gregoire - [My HTML + Webpage](https://docs.google.com/document/d/1sF4HqRD7pabFXqAzCfNR4euF4dayTy57suCjdxiBzUk/edit?usp=sharing)
 * Clare - [my html + webpage](https://docs.google.com/document/d/1xraK8JDxT8M7hvTlqhIFjYmQy1JQCQkmD4MRU16cSao/edit)
-* Erin - [My HTML + Webpage]
-(https://twitter.com/crowe_erin/status/1224081801431392256?s=20)
+
+* Erin - [My HTML + Webpage](https://twitter.com/crowe_erin/status/1224081801431392256?s=20)
