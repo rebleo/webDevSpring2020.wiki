@@ -34,3 +34,4 @@
 * Julia - [my html + webpage](https://sites.google.com/nyu.edu/juliakim/text-responses/web-development/ways-of-seeing-response) 
 * Neha - [my html and webpage!](https://docs.google.com/document/d/1MvPt4ZZB1jH7M9H1UmpnFyeDuTUsksitMFwVMBSw6xg/edit?usp=sharing)
 * Ty - [my html and webpage](https://docs.google.com/document/d/1jQePywMSRNy6QdGhk4AG3gR_b_XQCU5DGUslET4oJpk/edit?usp=sharing)
+* Thomas - [my html + webpage](https://wp.nyu.edu/thomaskno/2020/02/02/webdev/)
