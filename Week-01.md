@@ -37,3 +37,4 @@
 * Thomas - [my html + webpage](https://wp.nyu.edu/thomaskno/2020/02/02/webdev/)
 * Shakthi - [My HTML & Webpage](https://twitter.com/ShakthiShrree/status/1224048187083759622)
 * Gregoire - [My HTML + Webpage](https://docs.google.com/document/d/1sF4HqRD7pabFXqAzCfNR4euF4dayTy57suCjdxiBzUk/edit?usp=sharing)
+* Clare - [my html + webpage](https://docs.google.com/document/d/1xraK8JDxT8M7hvTlqhIFjYmQy1JQCQkmD4MRU16cSao/edit)
