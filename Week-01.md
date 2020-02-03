@@ -43,3 +43,5 @@
 * Erin - [My HTML + Webpage](https://twitter.com/crowe_erin/status/1224081801431392256?s=20)
 * Yuchen - [My html](https://drive.google.com/open?id=1FppjArLGNdQ-pv1PtHWCJy-rUi4lSMRb)+ [webpage](https://drive.google.com/file/d/1Jk9kPD_dBroys8vuiDsdtE18CMly6bvd/view?usp=sharing)
 * Curtis - [My HTML + Webpage](https://docs.google.com/document/d/1hs50w45l6g8GMM2vqTQq2x_sQzsEevCJtGWEOp_Qa40/edit?usp=sharing)
+* Alex - [My HTML + Webpage]
+(https://docs.google.com/document/d/1JoyzC05Mj-FW5CD1-CKs-5-5LnKGxnf3Jkv-Obxs3xk/edit?usp=sharing)
