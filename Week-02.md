@@ -10,13 +10,13 @@
 
 ***
 ##### [Monday's Git Slides from class](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.pdf)
-##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ##### Git Resources
 * [Git-Basics](https://github.com/rebleo/webDev2019/blob/master/week04/git-basics.pdf)
 * [Download Git](https://git-scm.com/downloads)
 * [Homebrew App Manager](https://brew.sh/)
 * [SSH Key Steps](https://github.com/rebleo/webDevSpring2020/blob/master/week02/gttng.md)
 * [Github Pages](https://pages.github.com/)
+##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ***
 
 ##### Class 04 - Wednesday February 5
