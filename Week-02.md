@@ -4,14 +4,13 @@
 * Git, Github + [Github Pages](https://pages.github.com/)
  * In Class Exercise: Setting up git + Github pages
 * Running a local HTTP server w/ the command line
-* HTML 
-  * < img >
-  * hyper linking
+
 
 ###### Assignment for Wednesday:
 * Finish setting up Git, Githup + your Github pages repo. 
 * Inside your repo create a new directory titled "Week01" - put your index.html assignment from last week inside + push the code to Github. 
 ***
+##### [Monday's Git Slides from class](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.pdf)
 ##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ##### Git Resources
 * [Git-Basics](https://github.com/rebleo/webDev2019/blob/master/week04/git-basics.pdf)
@@ -23,7 +22,9 @@
 
 
 ##### Class 04 - Wednesday February 5
-* Intro to Net Art
+* HTML 
+  * < img >
+  * hyper linking
 
 ###### Assignment for Monday:
 * Read:   
