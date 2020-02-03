@@ -2,13 +2,12 @@
 * Discuss Ways of Seeing reading
 * File paths, yr local machine + you
 * Git, Github + [Github Pages](https://pages.github.com/)
- * In Class Exercise: Setting up git + Github pages
-* Running a local HTTP server w/ the command line
-
+  * In Class: Setting up git, SSH key + Github pages
 
 ###### Assignment for Wednesday:
-* Finish setting up Git, Githup + your Github pages repo. 
+* Finish setting up Git, Github + your Github pages repo. 
 * Inside your repo create a new directory titled "Week01" - put your index.html assignment from last week inside + push the code to Github. 
+
 ***
 ##### [Monday's Git Slides from class](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.pdf)
 ##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
@@ -20,8 +19,9 @@
 * [Github Pages](https://pages.github.com/)
 ***
 
-
 ##### Class 04 - Wednesday February 5
+* Review - Command line + Github
+* Local Prototyping: Running a local HTTP server w/ the command line
 * HTML 
   * < img >
   * hyper linking
