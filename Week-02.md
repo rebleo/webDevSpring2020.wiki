@@ -1,5 +1,6 @@
 ##### Class 03 - Monday February 3
 * Discuss Ways of Seeing reading
+* File paths, yr local machine + you
 * Git, Github + Github Pages
 * Running a local HTTP server w/ the command line
 * HTML 
