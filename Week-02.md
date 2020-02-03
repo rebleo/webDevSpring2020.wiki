@@ -21,7 +21,7 @@
 
 ##### Class 04 - Wednesday February 5
 * Review - Command line + Github
-* Local Prototyping: Running a local HTTP server w/ the command line
+* Local Prototyping: Running a local HTTP server w/ the command line using Node.js or Python
 * HTML 
   * < img >
   * hyper linking
