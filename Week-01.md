@@ -39,7 +39,7 @@
 * Clare - [my html + webpage](https://docs.google.com/document/d/1xraK8JDxT8M7hvTlqhIFjYmQy1JQCQkmD4MRU16cSao/edit)
 * Matt - [My HTML](https://imgur.com/a/5WRFT22) + [Webpage](https://mag917.github.io/webdev/week1/index.html)
 
-* Erin - [My HTML + Webpage](https://twitter.com/crowe_erin/status/1224081801431392256?s=20)
+* Erin - [My HTML + Webpage](https://docs.google.com/document/d/1dfUK4u7tNsCFkHKn_tXF95eOYbiZWEWgJuqwRd9Mxhk/edit?usp=sharing)
 * Yuchen - [My html](https://drive.google.com/open?id=1FppjArLGNdQ-pv1PtHWCJy-rUi4lSMRb)+ [webpage](https://drive.google.com/file/d/1Jk9kPD_dBroys8vuiDsdtE18CMly6bvd/view?usp=sharing)
 * Curtis - [My HTML + Webpage](https://docs.google.com/document/d/1hs50w45l6g8GMM2vqTQq2x_sQzsEevCJtGWEOp_Qa40/edit?usp=sharing)
 * Alex - [My HTML + Webpage](https://docs.google.com/document/d/1JoyzC05Mj-FW5CD1-CKs-5-5LnKGxnf3Jkv-Obxs3xk/edit?usp=sharing)
