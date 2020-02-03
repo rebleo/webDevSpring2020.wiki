@@ -2,6 +2,7 @@
 * Discuss Ways of Seeing reading
 * File paths, yr local machine + you
 * Git, Github + [Github Pages](https://pages.github.com/)
+ * In Class Exercise: Setting up git + Github pages
 * Running a local HTTP server w/ the command line
 * HTML 
   * < img >
