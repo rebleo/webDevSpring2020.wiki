@@ -1,20 +1,26 @@
 ##### Class 03 - Monday February 3
 * Discuss Ways of Seeing reading
 * File paths, yr local machine + you
-* Git, Github + Github Pages
+* Git, Github + [Github Pages](https://pages.github.com/)
 * Running a local HTTP server w/ the command line
 * HTML 
   * < img >
   * Inputs
   * hyper linking
 
-  
+##### Git
+* [Git-Basics](https://github.com/rebleo/webDev2019/blob/master/week04/git-basics.pdf)
+* [Download Git](https://git-scm.com/downloads)
+* [Homebrew App Manager](https://brew.sh/)
+* [SSH Key Steps](https://github.com/rebleo/webDev2019/blob/master/week04/week04.md)
+* [Github Pages](https://pages.github.com/)
+
 ##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 
 ###### Assignment for Wednesday:
-* Intro to Net Art
-*
+* Finish setting up Git, Githup + your Github pages repo. 
+* Inside your repo create a new directory titled "Week01" - put your index.html assignment from last week inside + push the code to Github. 
 
 ##### Class 04 - Wednesday February 5
-* 
+* Intro to Net Art
  
