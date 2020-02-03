@@ -6,8 +6,11 @@
 * Running a local HTTP server w/ the command line
 * HTML 
   * < img >
-  * Inputs
   * hyper linking
+
+###### Assignment for Wednesday:
+* Finish setting up Git, Githup + your Github pages repo. 
+* Inside your repo create a new directory titled "Week01" - put your index.html assignment from last week inside + push the code to Github. 
 ***
 ##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ##### Git Resources
@@ -17,9 +20,7 @@
 * [SSH Key Steps](https://github.com/rebleo/webDevSpring2020/blob/master/week02/gttng.md)
 * [Github Pages](https://pages.github.com/)
 ***
-###### Assignment for Wednesday:
-* Finish setting up Git, Githup + your Github pages repo. 
-* Inside your repo create a new directory titled "Week01" - put your index.html assignment from last week inside + push the code to Github. 
+
 
 ##### Class 04 - Wednesday February 5
 * Intro to Net Art
