@@ -25,6 +25,7 @@
 * HTML 
   * < img >
   * hyper linking
+* Intro to Net Art
 
 ###### Assignment for Monday:
 * Read:   
