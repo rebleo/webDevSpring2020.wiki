@@ -27,8 +27,9 @@
 * HTML 
   * block vs. inline
   * semantic elements
+ * < img >
   * hyper linking: relative vs. absolute urls
-  * < img >
+ 
   
 
 
