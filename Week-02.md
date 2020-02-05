@@ -9,17 +9,18 @@
 * Inside your repo create a new directory titled "Week01" - put your index.html assignment from last week inside + push the code to Github. 
 
 ***
-##### [Monday's Git Slides from class](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.pdf)
 ##### Git Resources
 * [Git-Basics](https://github.com/rebleo/webDev2019/blob/master/week04/git-basics.pdf)
 * [Download Git](https://git-scm.com/downloads)
 * [Homebrew App Manager](https://brew.sh/)
 * [SSH Key Steps](https://github.com/rebleo/webDevSpring2020/blob/master/week02/gttng.md)
 * [Github Pages](https://pages.github.com/)
-##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ##### [npm node.js http server module](https://www.npmjs.com/package/http-server)
 ***
-
+##### 
+* [Week 2 Slides from class](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.pdf)
+* [Week 2 code from class](https://github.com/rebleo/webDevSpring2020/blob/master/week02/code)
+* [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
 ##### Class 04 - Wednesday February 5
 * Review - Command line + Github
 * Local Prototyping: Running a local HTTP server w/ the command line using Node.js or Python
