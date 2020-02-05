@@ -25,8 +25,11 @@
 * Local Prototyping: Running a local HTTP server w/ the command line using Node.js or Python
 * Intro to Net Art
 * HTML 
+  * block vs. inline
+  * semantic elements
+  * hyper linking: relative vs. absolute urls
   * < img >
-  * hyper linking
+  
 
 
 ###### Assignment for Monday:
