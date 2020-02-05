@@ -17,6 +17,7 @@
 * [SSH Key Steps](https://github.com/rebleo/webDevSpring2020/blob/master/week02/gttng.md)
 * [Github Pages](https://pages.github.com/)
 ##### [HTML + Unix Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week02/week02.md)
+##### [npm node.js http server module](https://www.npmjs.com/package/http-server)
 ***
 
 ##### Class 04 - Wednesday February 5
