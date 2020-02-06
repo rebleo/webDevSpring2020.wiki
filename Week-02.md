@@ -43,4 +43,4 @@
 
 ###### Bush + Berner's Lee Responses:
 * Ty - [my webpage](https://tywenrick3.github.io/week_02/)
-* Julia - [My Webpage](file:///Users/juliakim/Desktop/webDev/juliaykimm.github.io/week02/readings2Responses.html) 
+* Julia - [My Webpage](https:///Users/juliakim/Desktop/webDev/juliaykimm.github.io/week02/readings2Responses.html) 
