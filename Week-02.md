@@ -42,3 +42,4 @@
 * Add your work to your class repo, push to Github + GP + please post a link to your work by your name below before 6pm Sunday Night.
 
 ###### Bush + Berner's Lee Responses:
+* Ty - [my webpage](https://tywenrick3.github.io/week_02/)
