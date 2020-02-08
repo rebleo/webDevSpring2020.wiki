@@ -46,3 +46,4 @@
 * MJ - [my webpage](https://mj2360.github.io/Week02/week2.html.html)
 * Julia - [My Webpage](https://juliaykimm.github.io/week02/reading2Response.html)
 * Joan - [My Webpage](https://jhuang3047.github.io/Week02/homework02.html)
+* Josephine - [My Webpage](https://jokamanlee.github.io/Week02/index.html)
