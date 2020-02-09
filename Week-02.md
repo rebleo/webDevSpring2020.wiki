@@ -49,4 +49,4 @@
 * Josephine - [My Webpage](https://jokamanlee.github.io/Week02/index.html)
 * Thomas - [my Webpage](https://thomaskno.github.io/Week02/reading-response-2.html)
 * Neha - [My Webpage!](https://neha-vasu.github.io/overall/Week2ReadingResponse.html)
-* Matt - [My Webpage] (https://mag917.github.io/webdev/week02)
+* Matt - [My Webpage](https://mag917.github.io/webdev/week02)
