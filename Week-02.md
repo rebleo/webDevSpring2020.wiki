@@ -51,3 +51,4 @@
 * Neha - [My Webpage!](https://neha-vasu.github.io/overall/Week2ReadingResponse.html)
 * Matt - [My Webpage](https://mag917.github.io/webdev/week02)
 * Curtis - [My Webpage](https://curtispak.github.io/Week02/index.html)
+* Gregoire - [My Webpage](https://gdrigo.github.io/weekTwo/AssignmentTwo/)
