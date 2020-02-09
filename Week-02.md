@@ -52,3 +52,4 @@
 * Matt - [My Webpage](https://mag917.github.io/webdev/week02)
 * Curtis - [My Webpage](https://curtispak.github.io/Week02/index.html)
 * Gregoire - [My Webpage](https://gdrigo.github.io/weekTwo/AssignmentTwo/)
+* Yuchen - [My WebPage](https://doveliyuchen.github.io/week02/reading-response)
