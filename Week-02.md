@@ -53,3 +53,4 @@
 * Curtis - [My Webpage](https://curtispak.github.io/Week02/index.html)
 * Gregoire - [My Webpage](https://gdrigo.github.io/weekTwo/AssignmentTwo/)
 * Yuchen - [My WebPage](https://doveliyuchen.github.io/week02/reading-response)
+* Shakthi - [My Webpage](https://areum-fanny.github.io/week2/index.html)
