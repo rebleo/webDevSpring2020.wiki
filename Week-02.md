@@ -48,4 +48,4 @@
 * Joan - [My Webpage](https://jhuang3047.github.io/Week02/homework02.html)
 * Josephine - [My Webpage](https://jokamanlee.github.io/Week02/index.html)
 * Thomas - [my Webpage](https://thomaskno.github.io/Week02/reading-response-2.html)
-* Neha - [My Webpage!] (https://neha-vasu.github.io/overall/Week2ReadingResponse.html)
+* Neha - [My Webpage!](https://neha-vasu.github.io/overall/Week2ReadingResponse.html)
