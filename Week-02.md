@@ -54,4 +54,3 @@
 * Gregoire - [My Webpage](https://gdrigo.github.io/weekTwo/AssignmentTwo/)
 * Yuchen - [My WebPage](https://doveliyuchen.github.io/week02/reading-response)
 * Shakthi - [My Webpage](https://areum-fanny.github.io/week02/index.html)
-* Zuhao - [My Webpage] (https://Andrew6324.github.io/blob/master/week02/homework.html)
