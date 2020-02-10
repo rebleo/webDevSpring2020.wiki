@@ -13,3 +13,10 @@
 * Multiple Page Websites
 
 ###### Assignment for Wednesday Feb:
+* Design inspiration. Each student will choose 1 movement, artist, or designer for a 5 min presentation to the class. Share a brief introduction to the movements, artists, or designers and at least 3 images for each.
+* You MUST create your slidedeck using HTML, CSS + host on your class site. Each slide could be a page you link to from the slide before. Use an external styling sheet to keep the styling of your presentation uniform. 
+* Your slide deck website must include:
+  * it's own directory + file path linked from your class site home page
+  * at least one instance of CSS classes + one ids
+  * an "images" or "assets" directory to hold your media 
+  * more tbd
