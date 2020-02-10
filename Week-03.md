@@ -9,6 +9,7 @@
 
 ##### Class 06 - Wednesday February 12
 * Code Studio - Finish Self Portraits + finish setting up class sites
-* 
+* Look at Self Portraits
+* Multiple Page Websites
 
 ###### Assignment for Wednesday Feb:
