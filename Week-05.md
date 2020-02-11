@@ -1,4 +1,8 @@
 ##### Class 08 - Monday February 24
-* Responsive Web Design, Media Queries + CSS Flexbox
+* Site Maps + Wireframes
+* CSS Positioning
+* Responsive Web Design
+
 ##### Class 09 - Wednesday February 26
-* CSS Grids
+* CSS Flex + Grid Display
+* CSS Animation
