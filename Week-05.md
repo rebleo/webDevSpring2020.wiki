@@ -4,5 +4,3 @@
 * Responsive Web Design
 
 ##### Class 09 - Wednesday February 26
-* CSS Flex + Grid Display
-* CSS Animation
