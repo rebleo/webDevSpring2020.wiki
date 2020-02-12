@@ -19,7 +19,7 @@
 
 ✩ MJ
 
-✩ Julia
+✩ Julia - [website](https://juliaykimm.github.io/)
 
 ✩ Thomas - [//myWebsite](http://thomaskno.github.io/)
 
