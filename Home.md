@@ -15,7 +15,7 @@
 
 ✩ Matt [//connect|website](https://mag917.github.io/webdev)
 
-✩ Joan
+✩ Joan [website](https://jhuang3047.github.io/)
 
 ✩ MJ
 
