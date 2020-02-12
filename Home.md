@@ -19,7 +19,8 @@
 
 ✩ MJ
 
-✩ Julia - 
+✩ Julia
+
 ✩ Thomas - [//myWebsite](http://thomaskno.github.io/)
 
 ✩ Josephine - [My Web](https://jokamanlee.github.io/Self_Portrait/)
