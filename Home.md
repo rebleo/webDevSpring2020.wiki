@@ -13,7 +13,7 @@
 
 ✩ Shakthi
 
-✩ Matt [terminal//:mg-webdev](mag960.github.io/webdev)
+✩ Matt [My Site](mag917.github.io/webdev)
 
 ✩ Joan
 
