@@ -19,6 +19,7 @@
 * Your slide deck website must include:
   * it's own directory + file path linked from your class site home page
   * Multiple HTML pages controlled by 1 external styling sheet
+  * Some navigation with links to relative file path to go to the next "slide"
   * at least one instance of CSS [classes](https://developer.mozilla.org/en-US/docs/Web/CSS/Class_selectors) + one [id](https://developer.mozilla.org/en-US/docs/Web/CSS/ID_selectors)
   * an "images" or "assets" directory to hold your media. An "pages" or "slides" directory to hold your pages.
 * Post a link to your Design Thinking Presentation Web Site (Slide Deck) by midnight on Tuesday. [Post it here.](https://github.com/rebleo/webDevSpring2020/wiki/Week-04)
