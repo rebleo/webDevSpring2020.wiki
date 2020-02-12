@@ -1,5 +1,6 @@
 ##### Students
-Rebecca - [My Class Site](http://rebleo.github.io/nyu/)
+✩ Rebecca - [My Class Site](http://rebleo.github.io/nyu/)
+
 ✩ Joel
 
 ✩ Clare
