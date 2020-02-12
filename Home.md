@@ -9,7 +9,7 @@
 
 ✩ Gregoire 
 
-✩ Alex
+✩ Alex - [MyWeb](https://alexduan8.github.io/)
 
 ✩ Shakthi
 
