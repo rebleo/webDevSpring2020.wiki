@@ -21,7 +21,7 @@
 
 ✩ Julia 
 
-✩ Thomas
+✩ Thomas - [//myWebsite](http://thomaskno.github.io/)
 
 ✩ Josephine
 
