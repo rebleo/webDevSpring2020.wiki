@@ -3,7 +3,7 @@
 
 ✩ Joel
 
-✩ Clare
+✩ Clare - [my site](https://clareccoyne.github.io/)
 
 ✩ Erin
 
