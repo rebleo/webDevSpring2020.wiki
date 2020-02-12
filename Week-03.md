@@ -12,8 +12,9 @@
 ###### Class 06 - Wednesday February 12
 * Code Studio - Self Portraits + setting up class sites
 * Look at Self Portraits
-* Multiple Page Websites 
+
 ##### Assignment for Wednesday Feb 19:
+* If you didn't get your site + self portrait up during class - please post a link [here](https://github.com/rebleo/webDevSpring2020/wiki)
 * Design inspiration. Each student will choose 1 movement, artist, or designer for a 3-5 min presentation to the class. Share a brief introduction to the movements, artists, or designers and at least 3 images for each.
 * You MUST create your slidedeck using HTML, CSS + host on your class site. Each slide could be a page you link to from the slide before. Use an external styling sheet to keep the styling of your presentation uniform. 
 * Your slide deck website must include:
