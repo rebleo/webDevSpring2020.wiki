@@ -8,7 +8,7 @@
 ###### [Week 03 Resources](https://github.com/rebleo/webDevSpring2020/tree/master/week03)
 
 ###### Class 06 - Wednesday February 12
-* Code Studio - Finish Self Portraits + finish setting up class sites
+* Code Studio - Self Portraits + setting up class sites
 * Look at Self Portraits
 * Multiple Page Websites
 
