@@ -20,4 +20,4 @@
   * it's own directory + file path linked from your class site home page
   * at least one instance of CSS classes + one ids
   * an "images" or "assets" directory to hold your media 
-
+* Post a link to your Design Thinking Presentation Web Site (Slide Deck) by midnight on Tuesday. [Post it here.](https://github.com/rebleo/webDevSpring2020/wiki/Week-04)
