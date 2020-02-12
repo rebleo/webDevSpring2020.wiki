@@ -17,7 +17,7 @@
 
 ✩ Joan [My Class Site](https://jhuang3047.github.io/)
 
-✩ MJ
+✩ MJ   [site](https://mj2360.github.io/index.html)
 
 ✩ Julia - [website](https://juliaykimm.github.io/)
 
