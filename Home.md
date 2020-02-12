@@ -35,4 +35,4 @@
 
 ✩ Neha
 
-✩ Ty
+✩ Ty - [website](https://tywenrick3.github.io/)
