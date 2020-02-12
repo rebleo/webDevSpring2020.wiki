@@ -7,7 +7,7 @@
 
 ✩ Erin
 
-✩ Gregoire 
+✩ Gregoire [My Class Site](http://gdrigo.github.io/webDev/root/index.html)
 
 ✩ Alex - [MyWeb](https://alexduan8.github.io/)
 
