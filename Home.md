@@ -33,6 +33,6 @@
 
 ✩ Aadi
 
-✩ Neha
+✩ Neha - [self-portrait, main site coming soon! super excited:)](https://neha-vasu.github.io/overall/selfie/selfPortrait.html)
 
 ✩ Ty - [website](https://tywenrick3.github.io/)
