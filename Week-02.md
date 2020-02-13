@@ -56,4 +56,4 @@
 * Shakthi - [My Webpage](https://areum-fanny.github.io/week02/index.html)
 * Zuhao - [My Webpage](https://Andrew6324.github.io/week02/homework.html)
 * Clare - [my webpage](https://clareccoyne.github.io/week2.html)
-* Erin - [my webpage](https://docs.google.com/document/d/12oFfSTsW19SipLzc26e2AlyDqrhFJpUqp2iH6mcSyhs/edit?usp=sharing)
+* Erin - [my webpage](https://ec3136.github.io/Assignment2/)
