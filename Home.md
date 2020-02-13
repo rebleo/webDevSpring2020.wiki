@@ -23,7 +23,7 @@
 
 ✩ Thomas - [//myWebsite](http://thomaskno.github.io/)
 
-✩ Josephine - [My Web](https://jokamanlee.github.io/Self_Portrait/)
+✩ Josephine - [My Web](https://jokamanlee.github.io/mainWeb/)
 
 ✩ Yuchen-[MyWeb](https://doveliyuchen.github.io/)
 
