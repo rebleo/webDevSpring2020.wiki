@@ -4,4 +4,4 @@
 Design Inspiration Presentations:
 * Rebecca - [My Design Thinking Presentation - Marcel Duchamp](https://rebleo.github.io/nyu/duchamp/)
 * Joan - [My Design Thinking Presentation - Alyssa Monks](https://jhuang3047.github.io/Presentation/Slides/AlyssaMonksPresentation.html)
-* Sdnt 3
+* Neha - [My Design Thinking Presentation - Salvador Dali] (https://neha-vasu.github.io/overall/week04/dali.html)
