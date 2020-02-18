@@ -3,5 +3,5 @@
 ##### Class 07 - Wednesday February 19
 Design Inspiration Presentations:
 * Rebecca - [My Design Thinking Presentation - Marcel Duchamp](https://rebleo.github.io/nyu/duchamp/)
-* Joan - [y Design Thinking Presentation - Alyssa Monks](https://jhuang3047.github.io/Presentation/Slides/AlyssaMonksPresentation.html)
+* Joan - [My Design Thinking Presentation - Alyssa Monks](https://jhuang3047.github.io/Presentation/Slides/AlyssaMonksPresentation.html)
 * Sdnt 3
