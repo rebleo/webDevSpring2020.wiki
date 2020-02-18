@@ -2,6 +2,6 @@
 ##### CSS Resources: [Intro + Positioning](https://github.com/rebleo/webDevSpring2020/blob/master/week03/week03.md) + [Responsive, Text, etc](https://github.com/rebleo/webDevSpring2020/blob/master/week04/week04.md)
 ##### Class 07 - Wednesday February 19
 Design Inspiration Presentations:
-* Rebecca - [My Design Thinking Presentation - Marcel Duchamp](https://rebleo.github.io/nyu/duchamp/)
+* Rebecca - [My Great Design Thinking Presentation - Marcel Duchamp](https://rebleo.github.io/nyu/duchamp/)
 * Joan - [My Design Thinking Presentation - Alyssa Monks](https://jhuang3047.github.io/Presentation/Slides/AlyssaMonksPresentation.html)
 * Neha - [My Design Thinking Presentation - Salvador Dali](https://neha-vasu.github.io/overall/week04/dali.html)
