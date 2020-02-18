@@ -5,7 +5,7 @@
 
 ✩ Clare - [my site](https://clareccoyne.github.io/)
 
-✩ Erin
+✩ Erin - [My Class Site](https://ec3136.github.io/)
 
 ✩ Gregoire [My Class Site](http://gdrigo.github.io/webDev/)
 
