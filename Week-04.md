@@ -12,3 +12,5 @@ Design Inspiration Presentations:
 * Curtis - [My Design Thinking Presentation - Vincent Van Gogh](https://curtispak.github.io/Week03/vvg1.html)
 * Yuchen -[My Design Thinking Presentation - Paula Scher](https://doveliyuchen.github.io/week04/)
 * Gregoire - [My Design Thinking Presentation - Kehinde Wiley](https://gdrigo.github.io/webDev/weekFour/designThinkingPres/pages/)
+* Alex - [My Design Thinking Presentation - AWGE]
+(https://alexduan8.github.io/)
