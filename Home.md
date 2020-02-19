@@ -1,5 +1,5 @@
 ##### Students
-✩ Rebecca - [My Class Site](http://rebleo.github.io/nyu/)
+✩ Rebecca - [My Class Site](https://rebleo.github.io/nyu/s2020/)
 
 ✩ Joel
 
