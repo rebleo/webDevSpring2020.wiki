@@ -6,3 +6,4 @@ Design Inspiration Presentations:
 * Joan - [My Design Thinking Presentation - Alyssa Monks](https://jhuang3047.github.io/Presentation/Slides/AlyssaMonksPresentation.html)
 * Neha - [My Design Thinking Presentation - Salvador Dali](https://neha-vasu.github.io/overall/week04/dali.html)
 * Clare - [My Design Thinking Presentation - Internet Art](https://clareccoyne.github.io/week3.html)
+* Erin - [My Design Thinking Presentation - Sam Larson](https://ec3136.github.io/Assignment4/)
