@@ -4,4 +4,6 @@
 * CSS Positioning
 * Responsive Web Design
 * Intro to Midterm
+##### HW for Wednesday
+Read - [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html)
 ##### Class 09 - Wednesday February 26
