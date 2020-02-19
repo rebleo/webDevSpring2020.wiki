@@ -14,3 +14,4 @@ Design Inspiration Presentations:
 * Gregoire - [My Design Thinking Presentation - Kehinde Wiley](https://gdrigo.github.io/webDev/weekFour/designThinkingPres/pages/)
 * Alex - [My Design Thinking Presentation - AWGE](https://alexduan8.github.io/)
 * Josephine - [My Design Thinking Presentation - Takashi Murakami](https://jokamanlee.github.io/mainWeb/slide/firstSlide.html)
+* Julia - [My Design Thinking Presi - David Lynch](https://juliaykimm.github.io/week04/artistSlide1.html)
