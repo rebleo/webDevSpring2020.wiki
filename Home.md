@@ -27,7 +27,7 @@
 
 ✩ Yuchen-[MyWeb](https://doveliyuchen.github.io/)
 
-✩ Zuhao
+✩ Zuhao - [My Website](http://Andrew6324.github.io/week03/page/Main_page/mainpage.html)
 
 ✩ Curtis
 
