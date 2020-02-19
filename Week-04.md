@@ -11,3 +11,4 @@ Design Inspiration Presentations:
 * Ty - [My Design Thinking Presentation - Virgil Abloh](https://tywenrick3.github.io/week_03_SlideShow/index.html)
 * Curtis - [My Design Thinking Presentation - Vincent Van Gogh](https://curtispak.github.io/Week03/vvg1.html)
 * Yuchen -[My Design Thinking Presentation - Paula Scher](https://doveliyuchen.github.io/week04/)
+* Gregoire - [My Design Thinking Presentation - Kehinde Wiley](https://gdrigo.github.io/week04)
