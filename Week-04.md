@@ -8,3 +8,4 @@ Design Inspiration Presentations:
 * Clare - [My Design Thinking Presentation - Internet Art](https://clareccoyne.github.io/week3.html)
 * Erin - [My Design Thinking Presentation - Sam Larson](https://ec3136.github.io/Assignment4/)
 * Thomas - [My Design Thinking Presentation - German Expressionism](https://thomaskno.github.io/inspiration/Summary.html)
+* Ty - [My Design Thinking Presentation - Virgil Abloh](https://tywenrick3.github.io/week_03_SlideShow/index.html)
