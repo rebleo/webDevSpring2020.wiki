@@ -16,3 +16,4 @@ Design Inspiration Presentations:
 * Josephine - [My Design Thinking Presentation - Takashi Murakami](https://jokamanlee.github.io/mainWeb/slide/firstSlide.html)
 * Julia - [My Design Thinking Presi - David Lynch](https://juliaykimm.github.io/week04/artistSlide1.html)
 * Matt - [My Design Thinking Presentation | Ralph McQuarrie](https://mag917.github.io/webdev/week04/)
+* Zuhao - [My Design Thinking Presentation - Banksy](https://andrew6324.github.io/week03/page/presentation/presentation.html)
