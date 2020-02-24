@@ -2,6 +2,7 @@
 * Finish Design Inspiration Presentations
 * the display property
 * Responsive Web Design
+* Flex display
 
 
 ##### HW for Wednesday
