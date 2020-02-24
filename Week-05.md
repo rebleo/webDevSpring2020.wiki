@@ -9,3 +9,4 @@
 * Code Excercise - [Flexbox Frogg](https://flexboxfroggy.com/)
 ##### Class 09 - Wednesday February 26
 * Site Maps + Wireframes
+* Grid Display
