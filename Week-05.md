@@ -21,7 +21,7 @@
 * Pair 2 - [Pixar Meme Page](https://thomaskno.github.io/pairedProject/)
   * Neha 
   * Thomas 
-* Pair 3 - [Adventure](jokamanlee.github.io/adventure/adventure.html)
+* Pair 3 - [Adventure](https://jokamanlee.github.io/adventure/adventure.html)
   * Josephine
   * Julia 
   * Joan
