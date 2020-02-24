@@ -29,7 +29,7 @@
 
 ✩ Zuhao - [My Website](http://Andrew6324.github.io/week03/page/Main_page/mainpage.html)
 
-✩ Curtis
+✩ Curtis - [Website](https://curtispak.github.io/)
 
 ✩ Aadi - [site](http://aerofuzz.github.io/)
 
