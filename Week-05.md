@@ -3,11 +3,22 @@
 * the display property
 * Responsive Web Design
 * Flex display
+##### [Pair programming projects]:
+* Alex + Matt
+* Neha + Thomas 
+* Josephine, Julia + Joan
+* Clare + MJ
+* Yuchen + Ty
+* Curtin + Greg
+* Zuhao + Erin
 
 ##### [Week 05 Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week05/week05.md)
 ##### HW for Wednesday
 * Read - [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) +[MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
 * Code Excercise - [Flexbox Frogg](https://flexboxfroggy.com/)
+* Finish your pair programming assigmnet on your own post a link to your version here:
 ##### Class 09 - Wednesday February 26
 * Site Maps + Wireframes
 * Grid Display
+
+##### [Pair programming individual iterations]:
