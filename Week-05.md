@@ -16,9 +16,9 @@
 ##### HW for Wednesday
 * Read - [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) +[MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
 * Code Excercise - [Flexbox Frogg](https://flexboxfroggy.com/)
-* Finish your pair programming assigmnet on your own post a link to your version here:
+* Finish your pair programming assigmnet on your own post a link to your version [here](https://github.com/rebleo/webDevSpring2020/wiki/Week-05#pair-programming-individual-iterations):
 ##### Class 09 - Wednesday February 26
 * Site Maps + Wireframes
 * Grid Display
 
-##### [Pair programming individual iterations]:
+##### Pair programming individual iterations:
