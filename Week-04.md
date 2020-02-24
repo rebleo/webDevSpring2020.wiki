@@ -17,6 +17,7 @@ Design Inspiration Presentations:
 * Julia - [My Design Thinking Presi - David Lynch](https://juliaykimm.github.io/week04/artistSlide1.html)
 * Matt - [My Design Thinking Presentation | Ralph McQuarrie](https://mag917.github.io/webdev/week04/)
 * Zuhao - [My Design Thinking Presentation - Banksy](https://andrew6324.github.io/week03/page/presentation/presentation.html)
+
 *Joey - [My Design Thinking Presentation - Bad Bunny](https://signature2022.github.io/MDPBB.html)
 
 *MJ - [My Design Thinking Presentation - Francesca Woodman](https://mj2360.github.io/Week04/slids/week4.html)
