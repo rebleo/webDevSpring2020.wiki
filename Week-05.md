@@ -3,14 +3,6 @@
 * the display property
 * Responsive Web Design
 * Flex display
-##### Pair programming projects:
-* Alex + Matt - 
-* Neha + Thomas 
-* Josephine, Julia + Joan
-* Clare + MJ - 
-* Yuchen + Ty
-* Curtin + Greg
-* Zuhao + Erin
 
 ##### [Week 05 Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week05/week05.md)
 ##### HW for Wednesday
@@ -22,7 +14,7 @@
 * Site Maps + Wireframes
 * Grid Display
 
-##### Pair programming individual iterations:
+##### Pair programming projects:
 * Pair 1 - [Counter](https://alexduan8.github.io/week05.html)
   * Alex 
   * Matt
