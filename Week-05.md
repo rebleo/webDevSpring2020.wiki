@@ -21,7 +21,7 @@
 * Pair 2
   * Neha 
   * Thomas 
-* Pair 3
+* Pair 3 - [Adventure](jokamanlee.github.io/adventure/adventure.html)
   * Josephine
   * Julia 
   * Joan
