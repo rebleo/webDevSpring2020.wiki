@@ -31,7 +31,7 @@
 * Pair 5
   * Yuchen
   * Ty
-* Pair 6
+* Pair 6 - [POKER](https://gdrigo.github.io/webDev/weekFive/pairProgrammingInClass/)
   * Curtin 
   * Greg
 * Pair 7
