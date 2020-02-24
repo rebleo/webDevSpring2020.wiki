@@ -7,7 +7,7 @@
 * Alex + Matt
 * Neha + Thomas 
 * Josephine, Julia + Joan
-* Clare + MJ
+* Clare + MJ [Collage?](https://clareccoyne.github.io/flex.html)
 * Yuchen + Ty
 * Curtin + Greg
 * Zuhao + Erin
