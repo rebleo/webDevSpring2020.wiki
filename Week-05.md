@@ -18,6 +18,7 @@
 * Code Excercise - [Flexbox Frogg](https://flexboxfroggy.com/)
 * Finish your pair programming assigmnet on your own, push to your class site + post a link to your version [here](https://github.com/rebleo/webDevSpring2020/wiki/Week-05#pair-programming-individual-iterations):
 ##### Class 09 - Wednesday February 26
+* Look at pair programming project
 * Site Maps + Wireframes
 * Grid Display
 
