@@ -34,6 +34,6 @@
 * Pair 6 - [POKER](https://gdrigo.github.io/webDev/weekFive/pairProgrammingInClass/)
   * Curtin 
   * Greg
-* Pair 7
+* Pair 7 - [Resume](https://ec3136.github.io/Assignment5/)
   * Zuhao
   * Erin
