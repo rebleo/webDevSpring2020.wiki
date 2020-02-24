@@ -1,6 +1,6 @@
 ##### Class 08 - Monday February 24
 * Finish Design Inspiration Presentations
-* CSS Positioning
+* the display property
 * Responsive Web Design
 * Intro to Midterm
 https://flexboxfroggy.com/
