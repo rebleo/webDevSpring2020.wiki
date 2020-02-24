@@ -1,7 +1,7 @@
 ##### Students
 ✩ Rebecca - [My Class Site](https://rebleo.github.io/nyu/s2020/)
 
-✩ Joel
+✩ Joel -[Self Portrait](https://signature2022.github.io/sp.html)
 
 ✩ Clare - [my site](https://clareccoyne.github.io/)
 
