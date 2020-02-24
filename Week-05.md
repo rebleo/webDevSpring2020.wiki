@@ -28,7 +28,7 @@
 * Pair 4 - [Collage?](https://clareccoyne.github.io/flex.html)
   * Clare
   * MJ
-* Pair 5
+* Pair 5 - [Random Picker](https://tywenrick3.github.io/week_05/index.html)
   * Yuchen
   * Ty
 * Pair 6 - [POKER](https://gdrigo.github.io/webDev/weekFive/pairProgrammingInClass/)
