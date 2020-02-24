@@ -3,7 +3,7 @@
 * the display property
 * Responsive Web Design
 * Flex display
-##### [Pair programming projects]:
+##### Pair programming projects:
 * Alex + Matt
 * Neha + Thomas 
 * Josephine, Julia + Joan
