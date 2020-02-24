@@ -22,3 +22,10 @@
 * Grid Display
 
 ##### Pair programming individual iterations:
+* Alex + Matt
+* Neha + Thomas 
+* Josephine, Julia + Joan
+* Clare + MJ
+* Yuchen + Ty
+* Curtin + Greg
+* Zuhao + Erin
