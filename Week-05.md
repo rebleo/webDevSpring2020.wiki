@@ -4,7 +4,7 @@
 * Responsive Web Design
 * Flex display
 ##### Pair programming projects:
-* Alex + Matt
+* Alex + Matt - [Counter](https://alexduan8.github.io/week05.html)
 * Neha + Thomas 
 * Josephine, Julia + Joan
 * Clare + MJ - [Collage?](https://clareccoyne.github.io/flex.html)
