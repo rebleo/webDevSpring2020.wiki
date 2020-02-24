@@ -7,8 +7,8 @@
 ##### [Week 05 Resources](https://github.com/rebleo/webDevSpring2020/blob/master/week05/week05.md)
 ##### HW for Wednesday
 * Read - [A pixel is not a pixel](https://www.quirksmode.org/blog/archives/2010/04/a_pixel_is_not.html) +[MDN on Viewport](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
-* Code Excercise - [Flexbox Frogg](https://flexboxfroggy.com/)
-* Finish your pair programming assigmnet on your own, push to your class site + post a link to your version [here](https://github.com/rebleo/webDevSpring2020/wiki/Week-05#pair-programming-individual-iterations):
+* Code Exercise - [Flexbox Froggie](https://flexboxfroggy.com/)
+* Finish your pair programming assignment on your own, push to your class site + post a link to your version [here](https://github.com/rebleo/webDevSpring2020/wiki/Week-05#pair-programming-projects). ** DO NOT OVERWRITE YOUR CODE FROM CLASS - WE WANT TO SEE THE PROCESS **
 ##### Class 09 - Wednesday February 26
 * Look at pair programming project
 * Site Maps + Wireframes
