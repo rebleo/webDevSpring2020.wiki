@@ -18,7 +18,7 @@
 * Pair 1 - [Counter](https://alexduan8.github.io/week05.html)
   * Alex 
   * Matt
-* Pair 2
+* Pair 2 - [Pixar Meme Page](https://thomaskno.github.io/pairedProject/)
   * Neha 
   * Thomas 
 * Pair 3 - [Adventure](jokamanlee.github.io/adventure/adventure.html)
