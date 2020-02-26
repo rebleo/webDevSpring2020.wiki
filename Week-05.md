@@ -22,7 +22,7 @@
   * Matt
 * Pair 2 - [Pixar Meme Page](https://thomaskno.github.io/pairedProject/)
   * Neha - [Pixar Memes](https://neha-vasu.github.io/overall/week05/PixarMeme/index.html)
-  * Thomas 
+  * Thomas [Pixar Memes](https://thomaskno.github.io/pixarMemes/index.html)
 * Pair 3 - [Adventure](https://jokamanlee.github.io/adventure/adventure.html)
   * Josephine - [Adventure](https://jokamanlee.github.io/mainWeb/adventure/adventure.html)
   * Julia - [Adventure](https://juliaykimm.github.io/week05/adventure.html)
