@@ -48,3 +48,4 @@
 * Using Flexbox + other HTML/CSS concepts from the last few weeks create a three page website that responds to the above reading. You can think of this as a traditional written response - or using the logic of text + images, a creative response. If you get stuck, maybe pull some language from the reading to frame your site. 
 Watch: [CSS Grids by Coding Tech](https://www.youtube.com/watch?v=7kVeCqQCxlk)
 * Research + implement favio icon
+* Midterm concepts, sitemaps + wireframes are due on Wednesday
