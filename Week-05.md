@@ -37,3 +37,8 @@
 * Pair 7 - [Resume](https://ec3136.github.io/Assignment5/)
   * Zuhao
   * Erin
+
+
+***
+***
+Watch: [CSS Grids by Coding Tech](https://www.youtube.com/watch?v=7kVeCqQCxlk)
