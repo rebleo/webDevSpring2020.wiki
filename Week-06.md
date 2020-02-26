@@ -3,7 +3,9 @@
 * CSS Grids
 
 ##### Debord Response Sites:
-* rebecca's site
+* [stndt 1]()
+* [stndt 2]()
+* [stndt 3]()
 
 
 ##### Class 11 - Wednesday March 4
