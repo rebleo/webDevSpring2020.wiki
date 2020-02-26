@@ -11,8 +11,10 @@
 * Finish your pair programming assignment on your own, push to your class site + post a link to your version [here](https://github.com/rebleo/webDevSpring2020/wiki/Week-05#pair-programming-projects). ** DO NOT OVERWRITE YOUR CODE FROM CLASS - WE WANT TO SEE THE PROCESS **
 ##### Class 09 - Wednesday February 26
 * Look at pair programming project
+* More on Design
 * Site Maps + Wireframes
-* Grid Display
+* Intro to Midterm
+
 
 ##### Pair programming projects:
 * Pair 1 - [Counter](https://alexduan8.github.io/week05.html)
