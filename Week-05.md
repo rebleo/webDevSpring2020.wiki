@@ -18,7 +18,7 @@
 
 ##### Pair programming projects:
 * Pair 1 - [Counter](https://alexduan8.github.io/week05.html)
-  * Alex 
+  * Alex - [Counter](https://alexduan8.github.io/week05.html)
   * Matt
 * Pair 2 - [Pixar Meme Page](https://thomaskno.github.io/pairedProject/)
   * Neha - [Pixar Memes](https://neha-vasu.github.io/overall/week05/PixarMeme/index.html)
