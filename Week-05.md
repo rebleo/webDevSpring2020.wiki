@@ -26,7 +26,7 @@
   * Julia - [Adventure](https://juliaykimm.github.io/week05/adventure.html)
   * Joan - [Adventure-ish](https://jhuang3047.github.io/Adventure/choose_your_path.html)
 * Pair 4 - [Collage?](https://clareccoyne.github.io/flex.html)
-  * Clare
+  * Clare - [Collage?](https://clareccoyne.github.io/flex.html)
   * MJ -[Collage? (my-version)](https://mj2360.github.io/Week05/collage.html) 
 * Pair 5 - [Random Picker](https://tywenrick3.github.io/week_05/index.html)
   * Yuchen
