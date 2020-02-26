@@ -1,3 +1,4 @@
 ##### Class 14 - Monday March 23
-* Intro to JavaScript + the DOM
+* Midterm Project Presentations + Critique
 ##### Class 15 - Wednesday March 25
+* Midterm Project Presentations + Critique
