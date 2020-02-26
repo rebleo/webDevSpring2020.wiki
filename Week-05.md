@@ -37,7 +37,8 @@
   * Curtin 
   * Greg
 * Pair 7 - [Resume](https://ec3136.github.io/Assignment5/)
-  * Zuhao
+  * Zuhao - [Resume/Portfolio](https://Andrew6324.github.io/week05/Portfolio site/index.html)
+
   * Erin
 
 
