@@ -35,7 +35,7 @@
   * Ty
 * Pair 6 - [POKER](https://gdrigo.github.io/webDev/weekFive/pairProgrammingInClass/)
   * Curtis 
-  * Greg 
+  * Greg - [POKER](https://gdrigo.github.io/webDev/weekFive/poker/)
 * Pair 7 - [Resume](https://ec3136.github.io/Assignment5/)
   * Zuhao - [Resume/Portfolio](https://Andrew6324.github.io/week05/Portfolio_site/index.html)
 
