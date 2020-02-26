@@ -11,7 +11,7 @@
 
 ✩ Alex - [MyWeb](https://alexduan8.github.io/)
 
-✩ Shakthi
+✩ Shakthi - [Website](https://areum-fanny.github.io/)
 
 ✩ Matt [//connect|website](https://mag917.github.io/webdev)
 
