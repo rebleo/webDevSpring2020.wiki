@@ -31,7 +31,7 @@
   * MJ -[Collage? (my-version)](https://mj2360.github.io/Week05/collage.html) 
 * Pair 5 - [Random Picker](https://tywenrick3.github.io/week_05/index.html)
   * Yuchen - [Randomly Pick Food for You!](https://doveliyuchen.github.io/week05/)
-  * Ty
+  * Ty - [Random Choice maker](https://tywenrick3.github.io/week_05/index.html)
 * Pair 6 - [POKER](https://gdrigo.github.io/webDev/weekFive/pairProgrammingInClass/)
   * Curtis 
   * Greg - [POKER](https://gdrigo.github.io/webDev/weekFive/poker/)
