@@ -12,7 +12,6 @@
 ##### Class 09 - Wednesday February 26
 * Look at pair programming project
 * More on Design
-* Site Maps + Wireframes
 * Intro to Midterm
 
 
