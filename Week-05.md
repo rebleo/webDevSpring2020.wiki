@@ -22,7 +22,7 @@
   * Neha 
   * Thomas 
 * Pair 3 - [Adventure](https://jokamanlee.github.io/adventure/adventure.html)
-  * Josephine
+  * Josephine - [Adventure](https://jokamanlee.github.io/mainWeb/adventure/adventure.html)
   * Julia - [Adventure](https://juliaykimm.github.io/week05/adventure.html)
   * Joan - [Adventure-ish](https://jhuang3047.github.io/Adventure/choose_your_path.html)
 * Pair 4 - [Collage?](https://clareccoyne.github.io/flex.html)
