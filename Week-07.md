@@ -1,6 +1,7 @@
 ##### Class 12 - Monday March 9
-* Midterm Project + Presentations
+* Intro to Javascript
+* Midterm Code Studio
 ##### Class 13 - Wednesday March 11
-* Midterm Project + Presentations
+* Midterm Project User Testing
 
 { ---- Spring break next week. ---- }
