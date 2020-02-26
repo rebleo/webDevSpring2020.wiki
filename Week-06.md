@@ -9,5 +9,5 @@
 
 
 ##### Class 11 - Wednesday March 4
-* Midterm concepts, wireframes + sitemaps due
+* Midterm concepts + design strategy due
 * CSS Animation
