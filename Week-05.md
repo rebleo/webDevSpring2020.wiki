@@ -42,3 +42,4 @@
 ***
 ***
 Watch: [CSS Grids by Coding Tech](https://www.youtube.com/watch?v=7kVeCqQCxlk)
+* Research + implement favio icon
