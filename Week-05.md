@@ -29,7 +29,7 @@
   * Clare - [Collage?](https://clareccoyne.github.io/flex.html)
   * MJ -[Collage? (my-version)](https://mj2360.github.io/Week05/collage.html) 
 * Pair 5 - [Random Picker](https://tywenrick3.github.io/week_05/index.html)
-  * Yuchen
+  * Yuchen - [Randomly Pick Food for You!](https://doveliyuchen.github.io/week05/)
   * Ty
 * Pair 6 - [POKER](https://gdrigo.github.io/webDev/weekFive/pairProgrammingInClass/)
   * Curtin 
