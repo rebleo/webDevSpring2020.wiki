@@ -34,7 +34,7 @@
   * Yuchen - [Randomly Pick Food for You!](https://doveliyuchen.github.io/week05/)
   * Ty
 * Pair 6 - [POKER](https://gdrigo.github.io/webDev/weekFive/pairProgrammingInClass/)
-  * Curtin 
+  * Curtis 
   * Greg 
 * Pair 7 - [Resume](https://ec3136.github.io/Assignment5/)
   * Zuhao - [Resume/Portfolio](https://Andrew6324.github.io/week05/Portfolio_site/index.html)
