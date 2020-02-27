@@ -24,7 +24,7 @@
   * Thomas [Pixar Memes](https://thomaskno.github.io/pixarMemes/index.html)
 * Pair 3 - [Adventure](https://jokamanlee.github.io/oldAdventure/adventureBegin.html)
   * Josephine - [Adventure](https://jokamanlee.github.io/mainWeb/adventure/adventure.html)
-  * Julia - [Adventure](https://juliaykimm.github.io/week05/adventure.html)
+  * Julia - [Adventure](https://juliaykimm.github.io/week05/adventure/adventure.html)
   * Joan - [Adventure-ish](https://jhuang3047.github.io/Adventure/choose_your_path.html)
 * Pair 4 - [Collage?](https://clareccoyne.github.io/flex.html)
   * Clare - [Collage?](https://clareccoyne.github.io/flex.html)
