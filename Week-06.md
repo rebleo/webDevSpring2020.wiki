@@ -3,7 +3,7 @@
 * CSS Grids
 
 ##### Debord Response Sites:
-* Julia - 
+* Julia - [response](https://https://juliaykimm.github.io/week05/SocietyOfTheSpectacle/readingResponse3_1.html)
 * [stndt 2]()
 * [stndt 3]()
 
