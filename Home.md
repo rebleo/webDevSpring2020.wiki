@@ -33,6 +33,6 @@
 
 ✩ Aadi - [site](http://aerofuzz.github.io/)
 
-✩ Neha - [self-portrait (MAKE SURE TO CLICK THE SUN!), main site coming soon! super excited:)](https://neha-vasu.github.io/overall/selfie/selfPortrait.html)
+✩ Neha - [My Website](https://neha-vasu.github.io/)
 
 ✩ Ty - [website](https://tywenrick3.github.io/)
