@@ -38,7 +38,7 @@
 * Pair 7 - [Resume](https://ec3136.github.io/Assignment5/)
   * Zuhao - [Resume/Portfolio](https://Andrew6324.github.io/week05/Portfolio_site/index.html)
 
-  * Erin
+  * Erin -[Resume/Portfolio](https://ec3136.github.io/Assignment5b/)
 
 
 ***
