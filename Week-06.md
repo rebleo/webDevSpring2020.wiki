@@ -8,6 +8,7 @@
 * Josephine - [Response](https://jokamanlee.github.io/mainWeb/Spectacle/spectacle.html)
 * Yuchen -[Response](https://doveliyuchen.github.io/week06/)
 * Ty - [Response](https://tywenrick3.github.io/week_06/index.html)
+* Thomas - [Response](https://thomaskno.github.io/readingResponseThree/beingResources/index.html)
 * [stndt 3]()
 
 
