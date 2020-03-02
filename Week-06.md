@@ -6,7 +6,7 @@
 * Julia - [response](https://juliaykimm.github.io/week05/SocietyOfTheSpectacle/readingResponse3_1.html)
 * Neha - [Response](https://neha-vasu.github.io/overall/week06/)
 * Josephine - [Response](https://jokamanlee.github.io/mainWeb/Spectacle/spectacle.html)
-* [stndt 2]()
+* Yuchen -[Response](https://doveliyuchen.github.io/week06/)
 * [stndt 3]()
 
 
