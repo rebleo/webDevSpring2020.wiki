@@ -1,6 +1,7 @@
 ##### Class 10 - Monday March 2
 * Look at + Discuss Society of the Spectacle Sites
 * CSS Grids
+* intro to p5.js
 
 ##### Debord Response Sites:
 * Julia - [response](https://juliaykimm.github.io/week05/SocietyOfTheSpectacle/readingResponse3_1.html)
@@ -20,3 +21,4 @@
 ##### Class 11 - Wednesday March 4
 * Midterm concepts + design strategy due
 * CSS Animation
+* Media Queries
