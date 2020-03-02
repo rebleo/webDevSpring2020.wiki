@@ -13,7 +13,7 @@
 * Shakthi - [Response](https://areum-fanny.github.io/week05/page1.html)
 * Joan -[Response](https://jhuang3047.github.io/Spectacle/Spectacle.html)
 * Joey - [Response](https://signature2022.github.io/rr.html)
-* Curtis - [Response](https://curtispak.github.io/week04/spectacle1.html)
+* Curtis - [Response](https://curtispak.github.io/Week04/spectacle1.html)
 * Erin -[Response](https://ec3136.github.io/Assignment6/)
 * MJ -[Response](https://mj2360.github.io/Spectacle/spectacle.html)
 * Greg - [Response](https://gdrigo.github.io/webDev/weekSix/index.html)
