@@ -19,7 +19,7 @@
 * MJ -[Response](https://mj2360.github.io/Spectacle/spectacle.html)
 * Greg - [Response](https://gdrigo.github.io/webDev/weekSix/index.html)
 ##### Class 11 - Wednesday March 4
-* Midterm concepts + design strategy due
+* [Midterm concepts + design strategy due](https://github.com/rebleo/webDevSpring2020/blob/master/week06/mdtrm.pdf)
 * CSS Animation
 * Media Queries
 ##### Midterm Proposal Sites:
