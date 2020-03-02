@@ -10,7 +10,7 @@
 * Ty - [Response](https://tywenrick3.github.io/week_06/index.html)
 * Thomas - [Response](https://thomaskno.github.io/readingResponseThree/beingResources/index.html)
 * Zuhao - [Response](https://Andrew6324.github.io/week06/week06_page01.html)
-
+* Shakthi - [Response](https://areum-fanny.github.io/week05/page1.html)
 
 ##### Class 11 - Wednesday March 4
 * Midterm concepts + design strategy due
