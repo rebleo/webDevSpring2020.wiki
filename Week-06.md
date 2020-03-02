@@ -9,7 +9,7 @@
 * Yuchen -[Response](https://doveliyuchen.github.io/week06/)
 * Ty - [Response](https://tywenrick3.github.io/week_06/index.html)
 * Thomas - [Response](https://thomaskno.github.io/readingResponseThree/beingResources/index.html)
-* [stndt 3]()
+* Zuhao - [Response](https://Andrew6324.github.io/week06/week06_page01.html)
 
 
 ##### Class 11 - Wednesday March 4
