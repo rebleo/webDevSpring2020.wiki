@@ -7,6 +7,7 @@
 * Neha - [Response](https://neha-vasu.github.io/overall/week06/)
 * Josephine - [Response](https://jokamanlee.github.io/mainWeb/Spectacle/spectacle.html)
 * Yuchen -[Response](https://doveliyuchen.github.io/week06/)
+* Ty - [Response](https://tywenrick3.github.io/week_06/index.html)
 * [stndt 3]()
 
 
