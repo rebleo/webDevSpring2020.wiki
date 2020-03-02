@@ -13,6 +13,7 @@
 * Shakthi - [Response](https://areum-fanny.github.io/week05/page1.html)
 * Joan -[Response](https://jhuang3047.github.io/Spectacle/Spectacle.html)
 * Joey - [Response](https://signature2022.github.io/rr.html)
+* Curtis - [Response](https://curtispak.github.io/week04/spectacle1.html)
 
 ##### Class 11 - Wednesday March 4
 * Midterm concepts + design strategy due
