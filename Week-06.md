@@ -22,3 +22,6 @@
 * Midterm concepts + design strategy due
 * CSS Animation
 * Media Queries
+##### Midterm Proposal Sites:
+*
+*
