@@ -16,6 +16,7 @@
 * Curtis - [Response](https://curtispak.github.io/week04/spectacle1.html)
 * Erin -[Response](https://ec3136.github.io/Assignment6/)
 * MJ -[Response](https://mj2360.github.io/Spectacle/spectacle.html)
+* Greg - [Response] (https://gdrigo.github.io/webDev/weekSix/index.html)
 ##### Class 11 - Wednesday March 4
 * Midterm concepts + design strategy due
 * CSS Animation
