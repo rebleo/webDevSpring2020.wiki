@@ -37,3 +37,4 @@
 * Curtis - [Personal Website](https://curtispak.github.io/Week05/sitemap.html)
 * Greg - [RECORD COLLECTION](https://gdrigo.github.io/webDev/midtermProposal/index.html)
 * Clare - [my adventure game](https://clareccoyne.github.io/index.html)
+* Erin - [Gameboy?](https://ec3136.github.io/extras/)
