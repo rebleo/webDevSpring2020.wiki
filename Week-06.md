@@ -23,5 +23,5 @@
 * CSS Animation
 * Media Queries
 ##### Midterm Proposal Sites:
-*
+* Thomas - [Proposal: My Mind(Map)](https://thomaskno.github.io/midtermProposal/slide_one.html)
 *
