@@ -34,3 +34,4 @@
 * Zuhao - [Visual Art](http://Andrew6324.github.io/midterm_proposal/proposal.html)
 * Neha - [Love Yourself](https://neha-vasu.github.io/overall/midtermWireframe/index.html)
 * Aadi - [music promo](https://aerofuzz.github.io/midterm.html)
+* Curtis - [Personal Website](https://curtispak.github.io/Week05/sitemap.html)
