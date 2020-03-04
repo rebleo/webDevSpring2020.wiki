@@ -28,3 +28,4 @@
 * Julia - [personal site](https://juliaykimm.github.io/week06/midterm/midtermWireframe1.html)
 * Yuchen - [COVID-19](https://doveliyuchen.github.io/week06/project/index.html)
 * Joan - [Work Website](https://jhuang3047.github.io/MidtermProposal/MidtermProposal.html)
+* Shakthi - [Nail Art](https://areum-fanny.github.io/Midterm/Sitemap+Wireframe/sitemap.html)
