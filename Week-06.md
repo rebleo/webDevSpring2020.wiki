@@ -36,4 +36,4 @@
 * Aadi - [music promo](https://aerofuzz.github.io/midterm.html)
 * Curtis - [Personal Website](https://curtispak.github.io/Week05/sitemap.html)
 * Greg - [RECORD COLLECTION](https://gdrigo.github.io/webDev/midtermProposal/index.html)
-* Clare - [my adventure game](https://clareccoyne.github.io/midterm outline.html)
+* Clare - [my adventure game](https://clareccoyne.github.io/index.html)
