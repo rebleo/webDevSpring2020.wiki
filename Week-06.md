@@ -21,7 +21,7 @@
 ##### Class 11 - Wednesday March 4
 * [Midterm concepts + design strategy due](https://github.com/rebleo/webDevSpring2020/blob/master/week06/mdtrm.pdf)
 * CSS Animation
-* Media Queries
+
 ##### Midterm Proposal Sites:
 * Thomas - [My Mind](https://thomaskno.github.io/midtermProposal/slide_one.html)
 * Matt - [Impossible Worlds: Game Reviews from Another Universe](https://mag917.github.io/webdev/week06)
