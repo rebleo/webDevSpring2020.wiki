@@ -27,3 +27,4 @@
 * Matt - [Impossible Worlds: Game Reviews from Another Universe](https://mag917.github.io/webdev/week06)
 * Julia - [personal site](https://juliaykimm.github.io/week06/midterm/midtermWireframe1.html)
 * Yuchen - [COVID-19](https://doveliyuchen.github.io/week06/project/index.html)
+* Joan - [Work Website](https://jhuang3047.github.io/MidtermProposal/MidtermProposal.html)
