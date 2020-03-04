@@ -31,3 +31,4 @@
 * Shakthi - [Nail Art](https://areum-fanny.github.io/Midterm/Sitemap+Wireframe/sitemap.html)
 * Ty - [Bucket List Idea](https://tywenrick3.github.io/week_07/index.html)
 * Josephine - [Interactive Art Pieces](https://jokamanlee.github.io/Midterm/midtermPlan.html)
+* Zuhao - [Visual Art](http://Andrew6324.github.io/midterm_proposal/proposal.html)
