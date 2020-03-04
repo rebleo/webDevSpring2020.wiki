@@ -33,3 +33,4 @@
 * Josephine - [Interactive Art Pieces](https://jokamanlee.github.io/Midterm/midtermPlan.html)
 * Zuhao - [Visual Art](http://Andrew6324.github.io/midterm_proposal/proposal.html)
 * Neha - [Love Yourself](https://neha-vasu.github.io/overall/midtermWireframe/index.html)
+* Aadi - [music promo](https://aerofuzz.github.io/midterm.html)
