@@ -24,4 +24,4 @@
 * Media Queries
 ##### Midterm Proposal Sites:
 * Thomas - [My Mind](https://thomaskno.github.io/midtermProposal/slide_one.html)
-*
+* Matt - [Impossible Worlds: Game Reviews from Another Universe](https://mag917.github.io/webdev/week06)
