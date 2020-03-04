@@ -30,3 +30,4 @@
 * Joan - [Work Website](https://jhuang3047.github.io/MidtermProposal/MidtermProposal.html)
 * Shakthi - [Nail Art](https://areum-fanny.github.io/Midterm/Sitemap+Wireframe/sitemap.html)
 * Ty - [Bucket List Idea](https://tywenrick3.github.io/week_07/index.html)
+* Josephine - [Interactive Art Pieces](https://jokamanlee.github.io/Midterm/midtermPlan.html)
