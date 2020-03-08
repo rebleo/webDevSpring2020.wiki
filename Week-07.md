@@ -1,5 +1,5 @@
 ##### Class 12 - Monday March 9
-* Finish Midterm proposal discussion (Joel, Matt, Thomas + Greg)
+* Finish Midterm proposal discussion (Alex, Joel, Matt, Thomas + Greg)
 * Media Queries
 * Intro to Javascript
 * Midterm Code Studio
