@@ -35,7 +35,7 @@
 * Neha - [Love Yourself](https://neha-vasu.github.io/overall/midtermWireframe/index.html)
 * Aadi - [music promo](https://aerofuzz.github.io/midterm.html)
 * Curtis - [Personal Website](https://curtispak.github.io/Week05/sitemap.html)
-* Greg - [RECORD COLLECTION](https://gdrigo.github.io/webDev/midtermProposalV1/index.html)
+* Greg - [RECORD COLLECTION](https://gdrigo.github.io/webDev/midtermProposalV2/index.html)
 * Clare - [my adventure game](https://clareccoyne.github.io/index.html)
 * Erin - [Gameboy?](https://ec3136.github.io/extras/)
 * MJ- ["About Time"](https://mj2360.github.io/Week06/week06.html)
