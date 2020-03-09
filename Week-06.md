@@ -39,5 +39,5 @@
 * Clare - [my adventure game](https://clareccoyne.github.io/index.html)
 * Erin - [Gameboy?](https://ec3136.github.io/extras/)
 * MJ- ["About Time"](https://mj2360.github.io/Week06/week06.html)
-* Alex - [Interactive ASMR](https://alexduan8.github.io/midterm.html)
+* Alex - [Interactive ASMR](https://alexduan8.github.io/midterm/midterm.html)
 * Joey - [Stop Deforestation](https://signature2022.github.io/WF.html)
