@@ -24,3 +24,4 @@ Midterm-user testing
 * Josephine-[midterm](jokamanlee.github.io/mainWeb/Midterm/homepage.html)
 *Joan-[midterm](https://jhuang3047.github.io/Midterm/Midterm.html)
 * Shakthi-[midterm](https://areum-fanny.github.io/Midterm/homepage.html)
+* Thomas-[midterm](https://tk2325.github.io/midterm/index.html)
