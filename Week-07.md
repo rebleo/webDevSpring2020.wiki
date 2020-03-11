@@ -29,4 +29,4 @@ Midterm-user testing
 * Neha - [midterm paper prototypes, her css didn't load for some reason I cri](https://neha-vasu.github.io/overall/midtermUser/)
 * Neha - [midterm](https://neha-vasu.github.io/overall/midterm/)
 * Zuhao - [Midterm](https://andrew6324.github.io/Midterm_project/midterm.html)
-* Matt [Midterm test - works on chrome but firefox doesn't like it] (https://mag917.github.io/webdev/midtermtest/)
+* Matt [Midterm test - works on chrome but firefox doesn't like it](https://mag917.github.io/webdev/midtermtest/)
