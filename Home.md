@@ -21,7 +21,7 @@
 
 ✩ Julia - [website](https://juliaykimm.github.io/week01/webDevSite/index.html)
 
-✩ Thomas - [//myWebsite](http://thomaskno.github.io/)
+✩ Thomas - [//myWebsite](https://tk2325.github.io/)
 
 ✩ Josephine - [My Web](https://jokamanlee.github.io/mainWeb/)
 
