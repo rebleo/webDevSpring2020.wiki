@@ -23,3 +23,4 @@ Midterm-user testing
 * Erin-[midterm](https://ec3136.github.io/Midterm/)
 * Josephine-[midterm](jokamanlee.github.io/mainWeb/Midterm/homepage.html)
 *Joan-[midterm](https://jhuang3047.github.io/Midterm/Midterm.html)
+* Shakthi-[midterm](https://areum-fanny.github.io/Midterm/homepage.html)
