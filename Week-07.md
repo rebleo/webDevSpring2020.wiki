@@ -14,7 +14,7 @@
 { ---- Spring break next week. ---- }
 ##### Assignment for March 23
 * Work on your [midterm projects!](https://github.com/rebleo/webDevSpring2020/tree/master/week06#midterm-project) Prepare a 7 minute presentation for your time slot on Mon/Wednesday. Practice your presentation! Time yourself. Make sure all your notes are in order. 
-* Over the break read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan, 1967
+* If you want to get ahead over the break after projects are over we will be reading - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan, 1967
   * (you'll have a related design challenge assignment for it in a few weeks 👍)
 
 Midterm-user testing
