@@ -21,3 +21,4 @@ Midterm-user testing
 
 * Yuchen-[midterm](https://doveliyuchen.github.io/mid_term/)
 * Erin-[midterm](https://ec3136.github.io/Midterm/maze/)
+*Josephine-[midterm](jokamanlee.github.io/mainWeb/Midterm/homepage.html)
