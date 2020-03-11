@@ -1,6 +1,7 @@
 ##### Class 14 - Monday March 23
 * Midterm Project Presentations + Critique
 ##### Midterm Presentations in this order:
+00. Rebecca - [My Great MidtermPresentation]() - [My Great Midterm Project]()
 01. Joel
 02. Joan
 03. Aadi
@@ -22,4 +23,6 @@
 
 ##### Class 15 - Wednesday March 25
 * Midterm Project Presentations + Critique
-##### Midterm project sites due March 25 at 11:59pm
+
+After you are done your presentation please export your slide deck as a pdf, host it on your github pages + post a link to it by your name above. 
+##### Midterm project sites due March 25 at 11:59pm - post a link to your midterm website by your name above. 
