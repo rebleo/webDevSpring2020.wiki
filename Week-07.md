@@ -28,3 +28,4 @@ Midterm-user testing
 * Greg - [midterm](https://gdrigo.github.io/webDev/midtermProposalV3/index.html)
 * Neha - [midterm paper prototypes, her css didn't load for some reason I cri](https://neha-vasu.github.io/overall/midtermUser/)
 * Neha - [midterm](https://neha-vasu.github.io/overall/midterm/)
+* Zuhao - [Midterm](https://andrew6324.github.io/Midterm_project/midterm.html)
