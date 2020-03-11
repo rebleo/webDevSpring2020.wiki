@@ -33,3 +33,4 @@ Midterm-user testing
 * Thomas-[midterm](https://tk2325.github.io/midterm/index.html)
 * Julia - [midterm](https://juliaykimm.github.io/website/index.html)
 * Curtis - [midterm](https://curtispak.github.io/Week06/index.html)
+* Alex - [midterm](https://www.openprocessing.org/sketch/855993)
