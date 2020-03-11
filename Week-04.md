@@ -7,7 +7,7 @@ Design Inspiration Presentations:
 * Joan - [My Design Thinking Presentation - Alyssa Monks](https://jhuang3047.github.io/Presentation/Slides/AlyssaMonksPresentation.html)
 * Clare - [My Design Thinking Presentation - Internet Art](https://clareccoyne.github.io/week3.html)
 * Erin - [My Design Thinking Presentation - Sam Larson](https://ec3136.github.io/Assignment4/)
-* Thomas - [My Design Thinking Presentation - German Expressionism](https://thomaskno.github.io/inspiration/Summary.html)
+* Thomas - [My Design Thinking Presentation - German Expressionism](https://tk2325.github.io/inspiration/index.html)
 * Ty - [My Design Thinking Presentation - Virgil Abloh](https://tywenrick3.github.io/week_03_SlideShow/index.html)
 * Curtis - [My Design Thinking Presentation - Vincent Van Gogh](https://curtispak.github.io/Week03/vvg1.html)
 * Yuchen -[My Design Thinking Presentation - Paula Scher](https://doveliyuchen.github.io/week04/)
