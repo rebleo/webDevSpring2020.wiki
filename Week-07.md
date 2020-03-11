@@ -7,7 +7,7 @@
   * authoring callback functions
   * addEventListener()
 * Midterm Code Studio
-##### Class 13 - Wednesday March 11
+##### Class 13 - Wednesday March 11 - Web Class 01
 * Automate project presentation schedule
 * Midterm Project User Testing
 
