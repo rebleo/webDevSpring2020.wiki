@@ -9,7 +9,7 @@
 * Josephine - [Response](https://jokamanlee.github.io/mainWeb/Spectacle/spectacle.html)
 * Yuchen -[Response](https://doveliyuchen.github.io/week06/)
 * Ty - [Response](https://tywenrick3.github.io/week_06/index.html)
-* Thomas - [Response](https://thomaskno.github.io/readingResponseThree/beingResources/index.html)
+* Thomas - [Response](https://tk2325.github.io/readingResponseThree/beingResources/index.html)
 * Zuhao - [Response](https://Andrew6324.github.io/week06/week06_page01.html)
 * Shakthi - [Response](https://areum-fanny.github.io/week05/page1.html)
 * Joan -[Response](https://jhuang3047.github.io/Spectacle/Spectacle.html)
@@ -23,7 +23,7 @@
 * CSS Animation
 
 ##### Midterm Proposal Sites:
-* Thomas - [My Mind](https://thomaskno.github.io/midtermProposal/slide_one.html)
+* Thomas - [My Mind](https://tk2325.github.io/midtermProposal/slide_one.html)
 * Matt - [Impossible Worlds: Game Reviews from Another Universe](https://mag917.github.io/webdev/week06)
 * Julia - [personal site](https://juliaykimm.github.io/week06/midterm/midtermWireframe1.html)
 * Yuchen - [COVID-19](https://doveliyuchen.github.io/week06/project/index.html)
