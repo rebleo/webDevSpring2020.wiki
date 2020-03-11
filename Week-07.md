@@ -26,4 +26,3 @@ Midterm-user testing
 * Shakthi-[midterm](https://areum-fanny.github.io/Midterm/homepage.html)
 * MJ-[midterm](https://mj2360.github.io/Midterm/about-time.html)
 * Greg - [midterm](https://gdrigo.github.io/webDev/midtermProposalV3/index.html)
-* Zuhao - [Midterm](Andrew6324.github.io/Midterm_project/midterm.html)
