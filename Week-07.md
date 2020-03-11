@@ -32,4 +32,4 @@ Midterm-user testing
 * Matt [Midterm test - works on chrome but firefox doesn't like it](https://mag917.github.io/webdev/midtermtest/)
 * Thomas-[midterm](https://tk2325.github.io/midterm/index.html)
 * Julia - [midterm](https://juliaykimm.github.io/website/index.html)
-* Curtis - [midterm](https://curtispak.github.io/website/index.html)
+* Curtis - [midterm](https://curtispak.github.io/Week06/index.html)
