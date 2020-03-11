@@ -21,7 +21,7 @@ Midterm-user testing
 
 * Yuchen-[midterm](https://doveliyuchen.github.io/mid_term/)
 * Erin-[midterm](https://ec3136.github.io/Midterm/)
-* Josephine-[midterm](jokamanlee.github.io/mainWeb/Midterm/homepage.html)
+* Josephine-[midterm](https://jokamanlee.github.io/mainWeb/Midterm/homepage.html)
 *Joan-[midterm](https://jhuang3047.github.io/Midterm/Midterm.html)
 * Shakthi-[midterm](https://areum-fanny.github.io/Midterm/homepage.html)
 * MJ-[midterm](https://mj2360.github.io/Midterm/about-time.html)
