@@ -19,7 +19,7 @@
 
 ✩ MJ   [site](https://mj2360.github.io/index.html)
 
-✩ Julia - [website](https://juliaykimm.github.io/)
+✩ Julia - [website](https://juliaykimm.github.io/week01/website/index.html)
 
 ✩ Thomas - [//myWebsite](http://thomaskno.github.io/)
 
