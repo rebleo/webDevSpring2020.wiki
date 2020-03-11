@@ -47,7 +47,7 @@
 * Julia - [My Webpage](https://juliaykimm.github.io/week02/reading2Response.html)
 * Joan - [My Webpage](https://jhuang3047.github.io/Week02/homework02.html)
 * Josephine - [My Webpage](https://jokamanlee.github.io/Week02/index.html)
-* Thomas - [my Webpage](https://tk2325.github.io/Week02/reading-response-2.html)
+* Thomas - [my Webpage](https://tk2325.github.io/readingResponseTwo/index.html)
 * Neha - [My Webpage!](https://neha-vasu.github.io/overall/Week2ReadingResponse.html)
 * Matt - [My Webpage](https://mag917.github.io/webdev/week02)
 * Curtis - [My Webpage](https://curtispak.github.io/Week02/index.html)
