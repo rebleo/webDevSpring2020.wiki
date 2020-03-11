@@ -31,3 +31,4 @@ Midterm-user testing
 * Zuhao - [Midterm](https://andrew6324.github.io/Midterm_project/midterm.html)
 * Matt [Midterm test - works on chrome but firefox doesn't like it](https://mag917.github.io/webdev/midtermtest/)
 * Thomas-[midterm](https://tk2325.github.io/midterm/index.html)
+* Julia - [midterm](https://juliaykimm.github.io/website/index.html
