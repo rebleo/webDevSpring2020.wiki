@@ -17,7 +17,7 @@
 13. MJ
 14. Shakthi
 15. Alex
-16. Greg
+16. Greg - [My Great MidtermPresentation]() - [My Great Midterm Project](https://gdrigo.github.io/webDev/midtermProposalV3/)
 17. Matt
 18. Josephine
 
