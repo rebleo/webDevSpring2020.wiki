@@ -3,7 +3,7 @@
 ##### Midterm Presentations in this order:
 00. Rebecca - [My Great MidtermPresentation]() - [My Great Midterm Project]()
 01. Joel
-02. Joan
+02. Joan - [Midterm Presentation](https://jhuang3047.github.io/MidtermPresentation/MidtermPresentation.html) - [Midterm](https://jhuang3047.github.io/Midterm/Midterm.html)
 03. Aadi
 04. Zuhao
 05. Neha
