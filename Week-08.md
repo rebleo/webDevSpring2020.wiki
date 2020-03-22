@@ -19,7 +19,7 @@
 15. Alex
 16. Greg - [My Great MidtermPresentation]() - [My Great Midterm Project](https://gdrigo.github.io/webDev/midterm/)
 17. Matt
-18. Josephine
+18. Josephine - [Midterm](https://jokamanlee.github.io/mainWeb/Midterm/homepage.html)
 
 ##### Class 15 - Wednesday March 25
 * Midterm Project Presentations + Critique
