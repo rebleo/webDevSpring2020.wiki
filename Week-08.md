@@ -8,7 +8,7 @@
 04. Zuhao
 05. Neha
 06. Yuchen
-07. Ty - [Midterm Presentation]() - [Midterm Project](https://tywenrick3.github.io/week_08/index.html)
+07. Ty - [Midterm Presentation](https://docs.google.com/presentation/d/15lDpoeLsQZe5BszH0qwckCFWB2kbJ1qPjERkQcyQEF0/edit?usp=sharing) - [Midterm Project](https://tywenrick3.github.io/week_08/index.html)
 08. Clare
 09. Julia - [midterm](https://juliaykimm.github.io/website/index.html)
 10. Curtis
