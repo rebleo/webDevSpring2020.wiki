@@ -10,7 +10,7 @@
 06. Yuchen
 07. Ty - [Midterm Presentation]() - [Midterm Project](https://tywenrick3.github.io/week_08/index.html)
 08. Clare
-09. Julia - [midterm](juliaykimm.github.io/website/index.html)
+09. Julia - [midterm](https://juliaykimm.github.io/website/index.html)
 10. Curtis
 11. Erin
 12. Thomas
