@@ -16,7 +16,7 @@
 10. Curtis
 11. Erin
 12. Thomas
-13. MJ
+13. MJ -  [Midterm](https://mj2360.github.io/Midterm/about-time.html)
 14. Shakthi
 15. Alex
 16. Greg - [Midterm Presentation]() - [Midterm Project](https://gdrigo.github.io/webDev/midterm/)
