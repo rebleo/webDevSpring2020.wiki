@@ -1,7 +1,9 @@
 ##### Class 14 - Monday March 23
+* Class check-in. How y'all doing?
 * Midterm Project Presentations + Critique
+* Work on midterm projects
+
 ##### Midterm Presentations in this order:
-00. Rebecca - [My Great MidtermPresentation]() - [My Great Midterm Project]()
 01. Joel
 02. Joan - [Midterm Presentation](https://jhuang3047.github.io/MidtermPresentation/MidtermPresentation.html) - [Midterm](https://jhuang3047.github.io/Midterm/Midterm.html)
 03. Aadi
@@ -22,7 +24,7 @@
 18. Josephine - [Midterm](https://jokamanlee.github.io/mainWeb/Midterm/homepage.html)
 
 ##### Class 15 - Wednesday March 25
-* Midterm Project Presentations + Critique
+* Yr router + you
 
 After you are done your presentation please export your slide deck as a pdf, host it on your github pages + post a link to it by your name above. 
 ##### Midterm project sites due March 25 at 11:59pm - post a link to your midterm website by your name above. 
