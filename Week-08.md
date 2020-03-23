@@ -24,7 +24,6 @@
 18. Josephine - [Midterm](https://jokamanlee.github.io/mainWeb/Midterm/homepage.html)
 
 ##### Class 15 - Wednesday March 25
-* Yr router + you
 
 After you are done your presentation please export your slide deck as a pdf, host it on your github pages + post a link to it by your name above. 
 ##### Midterm project sites due March 25 at 11:59pm - post a link to your midterm website by your name above. 
