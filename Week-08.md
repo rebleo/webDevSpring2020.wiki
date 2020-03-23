@@ -8,7 +8,8 @@
 02. Joan - [Midterm Presentation](https://jhuang3047.github.io/MidtermPresentation/MidtermPresentation.html) - [Midterm](https://jhuang3047.github.io/Midterm/Midterm.html)
 03. Aadi
 04. Zuhao
-05. Neha
+05. Neha - [Midterm](https://neha-vasu.github.io/overall/midtermUpdated/main.html)
+[Midterm Presentation, I did embed my pdf on it and it works on my local host but I am not sure why it doesn't work when I pushed it I criii, the pdf is in my folder though (neha-vasu.github.io >> overall >> midtermPresentation >> loveYourself.pdf](https://neha-vasu.github.io/overall/midtermPresentation/ppt.html)
 06. Yuchen
 07. Ty - [Midterm Presentation](https://docs.google.com/presentation/d/15lDpoeLsQZe5BszH0qwckCFWB2kbJ1qPjERkQcyQEF0/edit?usp=sharing) - [Midterm Project](https://tywenrick3.github.io/week_08/index.html)
 08. Clare
