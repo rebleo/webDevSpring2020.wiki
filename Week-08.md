@@ -17,7 +17,7 @@
 10. Curtis
 11. Erin
 12. Thomas - [Midterm Presentation](https://docs.google.com/presentation/d/1iGmTu71OV7lrsX4PxzfneFAqOta7t6cXrVCw6NA4fr0/edit?usp=sharing) - [Midterm Project](https://tk2325.github.io/midterm/index.html)
-13. MJ -  [Midterm](https://mj2360.github.io/Midterm/about-time.html)
+13. MJ -  [Midterm Site](https://mj2360.github.io/Midterm/about-time.html) -  [Midterm Presentation](https://docs.google.com/presentation/d/1tMDVNkkqXKBJfYMY7kEAIkRyrs953rHYk8Tz8hB4V58/edit#slide=id.g81cd3e0319_1_32)
 14. Shakthi
 15. Alex
 16. Greg - [Midterm Presentation](https://docs.google.com/presentation/d/1aIE1n8x8X5AIoVPEAggGQr5LolkgSVLj-nDGuMwgW6s/edit?usp=sharing) - [Midterm Project](https://gdrigo.github.io/webDev/midterm/)
