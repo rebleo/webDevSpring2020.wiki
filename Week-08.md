@@ -6,7 +6,7 @@
 ##### Midterm Presentations in this order:
 01. Joel
 02. Joan - [Midterm Presentation](https://jhuang3047.github.io/MidtermPresentation/MidtermPresentation.html) - [Midterm](https://jhuang3047.github.io/Midterm/Midterm.html)
-03. Aadi
+03. Aadi - [Midterm](https://aerofuzz.github.io/midterm.html)
 04. Zuhao - [Midterm_revision](https://Andrew6324.github.io/week08/Midterm_project_2.0/midterm.html)
 05. Neha - [Midterm](https://neha-vasu.github.io/overall/midtermUpdated/main.html) -
 [Midterm Presentation, I did embed my pdf on it and it works on my local host but I am not sure why it doesn't work when I pushed it I criii, the pdf is in my folder though (neha-vasu.github.io >> overall >> midtermPresentation >> loveYourself.pdf](https://neha-vasu.github.io/overall/midtermPresentation/ppt.html)
