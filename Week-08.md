@@ -19,7 +19,7 @@
 12. Thomas - [Midterm Presentation](https://docs.google.com/presentation/d/1iGmTu71OV7lrsX4PxzfneFAqOta7t6cXrVCw6NA4fr0/edit?usp=sharing) - [Midterm Project](https://tk2325.github.io/midterm/index.html)
 13. MJ -  [Midterm Site](https://mj2360.github.io/Midterm/about-time.html) -  [Midterm Presentation](https://docs.google.com/presentation/d/1tMDVNkkqXKBJfYMY7kEAIkRyrs953rHYk8Tz8hB4V58/edit?usp=sharing)
 14. Shakthi
-15. Alex
+15. Alex - [Midterm Presentation](https://docs.google.com/presentation/d/1MiG4D5GDgGPC9Hcv5BK_I5VOc0wZR0Wi0xYi0to9uuU/edit?usp=sharing) - [Midterm Project](https://alexduan8.github.io/midterm/midtermwebsite.html)
 16. Greg - [Midterm Presentation](https://docs.google.com/presentation/d/1aIE1n8x8X5AIoVPEAggGQr5LolkgSVLj-nDGuMwgW6s/edit?usp=sharing) - [Midterm Project](https://gdrigo.github.io/webDev/midterm/)
 17. Matt
 18. Josephine - [Midterm Presentation](https://jokamanlee.github.io/mainWeb/Midterm/Web%20Dev%20Midterm.pdf)-[Midterm](https://jokamanlee.github.io/mainWeb/Midterm/homepage.html)
