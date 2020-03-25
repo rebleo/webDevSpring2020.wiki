@@ -15,7 +15,7 @@
 08. Clare - [Midterm Presentation](https://docs.google.com/presentation/d/1XBueMTLjyt1FX_cSL8KT3rGcg-LelKAyQujnZhCDq7E/edit?usp=sharing) [Midterm Project](https://clareccoyne.github.io/adventure.html)
 09. Julia - [midterm](https://juliaykimm.github.io/website/index.html)
 10. Curtis
-11. Erin
+11. Erin - [midterm](https://ec3136.github.io/Midterm/) | [midterm presentation]
 12. Thomas - [Midterm Presentation](https://docs.google.com/presentation/d/1iGmTu71OV7lrsX4PxzfneFAqOta7t6cXrVCw6NA4fr0/edit?usp=sharing) - [Midterm Project](https://tk2325.github.io/midterm/index.html)
 13. MJ -  [Midterm Site](https://mj2360.github.io/Midterm/about-time.html) -  [Midterm Presentation](https://docs.google.com/presentation/d/1tMDVNkkqXKBJfYMY7kEAIkRyrs953rHYk8Tz8hB4V58/edit?usp=sharing)
 14. Shakthi
