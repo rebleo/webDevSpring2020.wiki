@@ -22,7 +22,7 @@
 15. Alex
 16. Greg - [Midterm Presentation](https://docs.google.com/presentation/d/1aIE1n8x8X5AIoVPEAggGQr5LolkgSVLj-nDGuMwgW6s/edit?usp=sharing) - [Midterm Project](https://gdrigo.github.io/webDev/midterm/)
 17. Matt
-18. Josephine - [Midterm Presentation](jokamanlee.github.io/mainWeb/Midterm/Web Dev Midterm.pdf) [Midterm](https://jokamanlee.github.io/mainWeb/Midterm/homepage.html)
+18. Josephine - [Midterm Presentation](jokamanlee.github.io/mainWeb/Midterm/Web Dev Midterm.pdf)-[Midterm](https://jokamanlee.github.io/mainWeb/Midterm/homepage.html)
 
 ##### Class 15 - Wednesday March 25
 
