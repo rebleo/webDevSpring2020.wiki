@@ -13,7 +13,7 @@
 06. Yuchen - [midterm](https://doveliyuchen.github.io/mid_term/index.html) | [presentation](https://docs.google.com/presentation/d/1mk90yyeItZ5ua3J9xGGAwV7T5EP3FGz4l-YpRIqb9p8/edit?usp=sharing)
 07. Ty - [Midterm Presentation](https://docs.google.com/presentation/d/15lDpoeLsQZe5BszH0qwckCFWB2kbJ1qPjERkQcyQEF0/edit?usp=sharing) - [Midterm Project](https://tywenrick3.github.io/week_08/index.html)
 08. Clare - [Midterm Presentation](https://docs.google.com/presentation/d/1XBueMTLjyt1FX_cSL8KT3rGcg-LelKAyQujnZhCDq7E/edit?usp=sharing) [Midterm Project](https://clareccoyne.github.io/adventure.html)
-09. Julia - [midterm](https://juliaykimm.github.io/website/index.html)
+09. Julia - [midterm](https://juliaykimm.github.io/website/index.html) + [presentation](https://docs.google.com/presentation/d/1aGudKKm23gWqlPYn0PHw7GtqWMkjmB6oeLA3uUl5ojc/edit?usp=sharing)
 10. Curtis - [midterm](https://curtispak.github.io/Week06/index.html)
 11. Erin - [midterm](https://ec3136.github.io/Midterm/) | [midterm presentation](https://drive.google.com/file/d/1NBBuY5E8ZEAMRO07cOW0dC6qwL0QPQ0N/view?usp=sharing)
 12. Thomas - [Midterm Presentation](https://docs.google.com/presentation/d/1iGmTu71OV7lrsX4PxzfneFAqOta7t6cXrVCw6NA4fr0/edit?usp=sharing) - [Midterm Project](https://tk2325.github.io/midterm/index.html)
