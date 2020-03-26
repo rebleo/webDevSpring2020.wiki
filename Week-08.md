@@ -7,7 +7,7 @@
 01. Joel
 02. Joan - [Midterm Presentation](https://jhuang3047.github.io/MidtermPresentation/MidtermPresentation.html) - [Midterm](https://jhuang3047.github.io/Midterm/Midterm.html)
 03. Aadi - [Midterm](https://aerofuzz.github.io/midterm.html)
-04. Zuhao - [Midterm](https://Andrew6324.github.io/week08/Midterm_project_3.0/loading.html) | [Presentation](https://docs.google.com/presentation/d/1Zw9ZXJmjG8ih2W_ENjCNFNWE7HpA8cjafuA2EPBDJpA/edit?usp=sharing)
+04. Zuhao - [Midterm](https://Andrew6324.github.io/week08/Midterm_project_3.0/loading.html) | [Slides](https://docs.google.com/presentation/d/1Zw9ZXJmjG8ih2W_ENjCNFNWE7HpA8cjafuA2EPBDJpA/edit?usp=sharing) | [PDF](https://Andrew6324.github.io/week08/Midterm_Presentation.pdf)
 05. Neha - [Midterm](https://neha-vasu.github.io/overall/midtermUpdated/main.html) -
 [Midterm Presentation, I did embed my pdf on it and it works on my local host but I am not sure why it doesn't work when I pushed it I criii, the pdf is in my folder though (neha-vasu.github.io >> overall >> midtermPresentation >> loveYourself.pdf](https://neha-vasu.github.io/overall/midtermPresentation/ppt.html)
 06. Yuchen - [midterm](https://doveliyuchen.github.io/mid_term/index.html) | [presentation](https://docs.google.com/presentation/d/1mk90yyeItZ5ua3J9xGGAwV7T5EP3FGz4l-YpRIqb9p8/edit?usp=sharing)
