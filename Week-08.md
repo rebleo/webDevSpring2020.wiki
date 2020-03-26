@@ -16,7 +16,7 @@
 09. Julia - [midterm](https://juliaykimm.github.io/website/index.html) + [presentation](https://docs.google.com/presentation/d/1aGudKKm23gWqlPYn0PHw7GtqWMkjmB6oeLA3uUl5ojc/edit?usp=sharing)
 10. Curtis - [midterm](https://curtispak.github.io/Week06/index.html) || [presentation](https://docs.google.com/presentation/d/1yFWnFy7NNJLPL3bfQdtqwSwqjhwWt2n6kTguTNH5q1E/edit?usp=sharing)
 11. Erin - [midterm](https://ec3136.github.io/Midterm/) | [midterm presentation](https://drive.google.com/file/d/1NBBuY5E8ZEAMRO07cOW0dC6qwL0QPQ0N/view?usp=sharing)
-12. Thomas - [Midterm Presentation](https://docs.google.com/presentation/d/1iGmTu71OV7lrsX4PxzfneFAqOta7t6cXrVCw6NA4fr0/edit?usp=sharing) - [Midterm Project](https://tk2325.github.io/midterm/index.html)
+12. Thomas - [Google Slides](https://docs.google.com/presentation/d/1iGmTu71OV7lrsX4PxzfneFAqOta7t6cXrVCw6NA4fr0/edit?usp=sharing) - [Midterm](https://tk2325.github.io/midterm/index.html) - [PDF](https://tk2325.github.io/midterm_presentation.pdf)
 13. MJ -  [Midterm Site](https://mj2360.github.io/Midterm/about-time.html) -  [Midterm Presentation](https://docs.google.com/presentation/d/1tMDVNkkqXKBJfYMY7kEAIkRyrs953rHYk8Tz8hB4V58/edit?usp=sharing)
 14. Shakthi - [Midterm Site](https://areum-fanny.github.io/Midterm/homepage.html)
 15. Alex - [Midterm Presentation](https://docs.google.com/presentation/d/1MiG4D5GDgGPC9Hcv5BK_I5VOc0wZR0Wi0xYi0to9uuU/edit?usp=sharing) - [Midterm Project](https://alexduan8.github.io/midterm/midtermwebsite.html)
