@@ -1,4 +1,5 @@
 ##### Class 16 - Monday March 30
+* The Medium is the Message
 * Native JS + the DOM
 ##### Reading:
 * [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
