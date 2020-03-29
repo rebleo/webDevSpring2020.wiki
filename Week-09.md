@@ -10,5 +10,3 @@
 ##### Class 17 - Wednesday April 1
 * Intro JQuery
 
-##### Assignment 4 Monday
-* Create a response website to the Mchluah / Fiore reading.
