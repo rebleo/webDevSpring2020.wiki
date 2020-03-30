@@ -12,5 +12,12 @@
 * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 
 ##### Class 17 - Wednesday April 1
-* Button pair programming work
+Native ES Pairs
+1. Clare + Ty
+2. Curtis + MJ
+3. Julia + Yuchen
+4. Joan + Neha
+5. Erin + Zuhao
+6. Alex + Thomas
+7. Greg + Josephine
 
