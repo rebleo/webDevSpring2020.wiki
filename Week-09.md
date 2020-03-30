@@ -3,6 +3,8 @@
 * Native JS + the DOM
 * Pair programming exercise
 
+#### Assignment:
+* Create a [Glitch](https://glitch.com/) Account
 ##### Reading:
 * [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
 * [The Document Object Model - From Eloquent JS](https://eloquentjavascript.net/14_dom.html)
