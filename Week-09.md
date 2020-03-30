@@ -4,7 +4,9 @@
 * Pair programming exercise
 
 ##### Reading:
-* For Wednesday - [Collaborating w/ Zoom](https://support.zoom.us/hc/en-us/articles/115005706806)
+* For Wednesday - 
+  1. Read - [Collaborating w/ Zoom](https://support.zoom.us/hc/en-us/articles/115005706806)
+  2. If you haven't joined the Slack channel - do so! Important information - including class recordings - will be there. 
 * [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
 * [The Document Object Model - From Eloquent JS](https://eloquentjavascript.net/14_dom.html)
 * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
