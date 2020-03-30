@@ -8,5 +8,5 @@
 * [The Document Object Model - From Eloquent JS](https://eloquentjavascript.net/14_dom.html) - 
 
 ##### Class 17 - Wednesday April 1
-* Intro JQuery
+* Intro to JQuery?
 
