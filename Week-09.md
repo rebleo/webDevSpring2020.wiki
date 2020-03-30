@@ -1,5 +1,5 @@
 ##### Class 16 - Monday March 30
-* The Medium is the Message
+* [The Medium is the Message](https://web.mit.edu/allanmc/www/mcluhan.mediummessage.pdf)
 * Native JS + the DOM
 * Pair programming exercise
 
@@ -9,5 +9,5 @@
 * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 
 ##### Class 17 - Wednesday April 1
-* Intro to JQuery?
+* Button pair programming work
 
