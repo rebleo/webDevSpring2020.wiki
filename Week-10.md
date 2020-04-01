@@ -1,6 +1,9 @@
 ##### Class 18 - Monday April 6
 * Discuss Medium is the Message Sites
+* Intro to JQuery
+* Pair programming exercise
 ##### Reading:
 * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 * [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) - Tim O'Reily +  John Battelle, 2009
 ##### Class 19 - Wednesday April 8
+* Discuss pair programming exercises
