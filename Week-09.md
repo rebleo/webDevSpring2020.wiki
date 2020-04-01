@@ -19,7 +19,7 @@ Native ES Pairs
 [- Neha (Joan thought of the doggies :) )](https://neha-vasu.github.io/overall/java.html)
 - Joan [Buttons](https://jhuang3047.github.io/Week09/week09.html)
 5. Erin + Zuhao -[Button1](https://ec3136.github.io/pairprogramming/)| [Button2]
-6. Alex + Thomas - [Button](https://tk2325.github.io/javaButton/index.html)
+6. Alex + Thomas - [Button1](https://tk2325.github.io/javaButton/index.html) [Button2](https://alexduan8.github.io/Partner/index.html)
 7. Greg + Josephine - [Button](https://gdrigo.github.io/webDev/weekNine/index.html)
 8. Curtis + Yuchen + Shakthi [Button](https://areum-fanny.github.io/week09/index.html)
 
