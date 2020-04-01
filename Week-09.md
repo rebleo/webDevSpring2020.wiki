@@ -10,7 +10,8 @@
 * [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967
 * [The Document Object Model - From Eloquent JS](https://eloquentjavascript.net/14_dom.html)
 * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
-
+##### Assignment for Monday April 6:
+* Create a website that responds to Marshall McLuhan's The Medium is the Message // Massage. 
 ##### Class 17 - Wednesday April 1
 Native ES Pairs
 1. Clare + Ty [Random color button](https://tywenrick3.github.io/week_09_Button/index.html) [button](https://clareccoyne.github.io/java.html)
