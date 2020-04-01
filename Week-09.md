@@ -17,7 +17,7 @@ Native ES Pairs
 2. Julia + Yuchen
 4. Joan + Neha
 [- Neha (Joan thought of the doggies :) )](https://neha-vasu.github.io/overall/java.html)
-- Joan (she made a really pretty one with blue & red)
+- Joan (https://jhuang3047.github.io/Week09/week09.html)
 5. Erin + Zuhao -[Button1](https://ec3136.github.io/pairprogramming/)| [Button2]
 6. Alex + Thomas - [Button](https://tk2325.github.io/javaButton/index.html)
 7. Greg + Josephine - [Button](https://gdrigo.github.io/webDev/weekNine/index.html)
