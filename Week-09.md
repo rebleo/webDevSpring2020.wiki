@@ -14,12 +14,10 @@
 ##### Class 17 - Wednesday April 1
 Native ES Pairs
 1. Clare + Ty [Random color button](https://tywenrick3.github.io/week_09_Button/index.html) [button](https://clareccoyne.github.io/java.html)
-2. Curtis + MJ
-3. Julia + Yuchen
+2. Julia + Yuchen
 4. Joan + Neha
 [- Neha (Joan thought of the doggies :) )](https://neha-vasu.github.io/overall/java.html)
 - Joan (she made a really pretty one with blue & red)
-
 5. Erin + Zuhao
 6. Alex + Thomas
 7. Greg + Josephine
