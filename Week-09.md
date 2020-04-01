@@ -19,6 +19,6 @@ Native ES Pairs
 [- Neha (Joan thought of the doggies :) )](https://neha-vasu.github.io/overall/java.html)
 - Joan (she made a really pretty one with blue & red)
 5. Erin + Zuhao
-6. Alex + Thomas
+6. Alex + Thomas - [Button](https://tk2325.github.io/javaButton/index.html)
 7. Greg + Josephine
 8. Curtis + Yuchen + Shakthi [Button](https://areum-fanny.github.io/week09/index.html)
