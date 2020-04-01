@@ -17,6 +17,9 @@ Native ES Pairs
 2. Curtis + MJ
 3. Julia + Yuchen
 4. Joan + Neha
+[- Neha (Joan thought of the doggies tho :) )](https://neha-vasu.github.io/overall/java.html)
+[- Joan (she made a really pretty one with blue & red)]
+
 5. Erin + Zuhao
 6. Alex + Thomas
 7. Greg + Josephine
