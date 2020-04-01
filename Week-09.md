@@ -11,7 +11,7 @@
 * [The Document Object Model - From Eloquent JS](https://eloquentjavascript.net/14_dom.html)
 * [What is the DOM](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 ##### Assignment for Monday April 6:
-* Using JS - create a website that responds to Marshall McLuhan's The Medium is the Message // Massage. Post a link to it here: https://github.com/rebleo/webDevSpring2020/wiki/Week-10#muluhan-responses
+* Using JS - create a website that responds to Marshall McLuhan's The Medium is the Message // Massage. [Post a link to it here.](https://github.com/rebleo/webDevSpring2020/wiki/Week-10#muluhan-responses)
 ##### Class 17 - Wednesday April 1
 Native ES Pairs
 1. Clare + Ty [Random color button](https://tywenrick3.github.io/week_09_Button/index.html) [button](https://clareccoyne.github.io/java.html)
