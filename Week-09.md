@@ -22,3 +22,5 @@ Native ES Pairs
 6. Alex + Thomas - [Button](https://tk2325.github.io/javaButton/index.html)
 7. Greg + Josephine
 8. Curtis + Yuchen + Shakthi [Button](https://areum-fanny.github.io/week09/index.html)
+
+![Today's collaborative drawing](https://github.com/rebleo/webDevSpring2020/blob/master/week09/04012020.png)
