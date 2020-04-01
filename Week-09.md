@@ -15,7 +15,7 @@
 ##### Class 17 - Wednesday April 1
 Native ES Pairs
 1. Clare + Ty [Random color button](https://tywenrick3.github.io/week_09_Button/index.html) [button](https://clareccoyne.github.io/java.html)
-2. Julia + Yuchen
+2. Julia + Yuchen [pikachu window](https://juliaykimm.github.io/week09/theDOM.html)
 4. Joan + Neha
 [- Neha (Joan thought of the doggies :) )](https://neha-vasu.github.io/overall/java.html)
 - Joan [Buttons](https://jhuang3047.github.io/Week09/week09.html)
