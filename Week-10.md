@@ -8,7 +8,7 @@
 * Julia - [reading response](https://juliaykimm.github.io/week10/readingResponse.html)
 * Greg - [Reading Response](https://gdrigo.github.io/webDev/weekTen/index.html)
 * Josephine - [Reading Response](https://jokamanlee.github.io/mainWeb/massage/massage.html)
-* Neha - [Response, I wasn't able to fulfill my vision tho :(] (https://neha-vasu.github.io/overall/week10/massage.html)
+* Neha - [Response, I wasn't able to fulfill my vision tho :(](https://neha-vasu.github.io/overall/week10/massage.html)
 ##### Reading:
 * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 * [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) - Tim O'Reily +  John Battelle, 2009
