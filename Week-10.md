@@ -5,6 +5,7 @@
 ##### MuLuhan Responses:
 * rebleo
 * Ty - [website](https://tywenrick3.github.io/week_09_response/index.html)
+* Julia - [reading response](https://juliaykimm.github.io/week10/readingResponse.html)
 ##### Reading:
 * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 * [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) - Tim O'Reily +  John Battelle, 2009
