@@ -11,6 +11,7 @@
 * Neha - [Response, I wasn't able to fulfill my vision tho :(](https://neha-vasu.github.io/overall/week10/massage.html)
 * Joan -[Reading Response](https://jhuang3047.github.io/Week09/themediumisthemassage.html)
 * Clare - [reading response](https://clareccoyne.github.io/medium.html)
+* Alex - [Reading Response](https://alexduan8.github.io/medium/medium.html)
 ##### Reading:
 * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 * [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) - Tim O'Reily +  John Battelle, 2009
