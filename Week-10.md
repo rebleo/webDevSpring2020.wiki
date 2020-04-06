@@ -3,7 +3,6 @@
 * Intro to JQuery
 * Pair programming exercise
 ##### McLuhan Responses:
-* rebleo
 * Ty - [website](https://tywenrick3.github.io/week_09_response/index.html)
 * Julia - [reading response](https://juliaykimm.github.io/week10/readingResponse.html)
 * Greg - [Reading Response](https://gdrigo.github.io/webDev/weekTen/index.html)
