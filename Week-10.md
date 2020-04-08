@@ -1,6 +1,6 @@
 ##### Class 19 - Wednesday April  8
 * Collaborative Drawing Session: 
-  * "The imagination pictures the real..." Jack Spicer version
+  * "The imagination pictures the real..." Jack Spicer edition
 * Discuss Medium is the Message Sites
 * Web 2.0
 * Intro to JQuery
