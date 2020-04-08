@@ -1,6 +1,6 @@
 ##### Class 19 - Wednesday April  8
-* Collaborative Drawing Session: 
-  * "The imagination pictures the real..." Jack Spicer edition
+* [Collaborative Drawing Session: 
+  * "The imagination pictures the real..." Jack Spicer edition](https://rebleo.github.io/nyu/s2020/week10/)
 * Discuss Medium is the Message Sites
 * Web 2.0
 
