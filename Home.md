@@ -1,5 +1,4 @@
 ##### Students
-✩ Rebecca - [My Class Site](https://rebleo.github.io/nyu/s2020/)
 
 ✩ Joel -[Class Site](https://signature2022.github.io/MyP.html) + [Self Portrait](https://signature2022.github.io/sp.html) + [WireFrame](https://signature2022.github.io/WF.html)
 
@@ -36,3 +35,5 @@
 ✩ Neha - [My Website](https://neha-vasu.github.io/)
 
 ✩ Ty - [website](https://tywenrick3.github.io/)
+
+✩ Prof Rebecca - [My Class Site](https://rebleo.github.io/nyu/s2020/)
