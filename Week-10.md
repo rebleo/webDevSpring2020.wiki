@@ -17,4 +17,12 @@
 * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 * [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) - Tim O'Reily +  John Battelle, 2009
 
-##### Assignment:
+##### Assignment: Pair programming project
+* For Monday - Come up with ideas for a site / app. Be prepared to spend time on Monday talking with your partner + begin building your project. In the second half of class on Monday pairs will pitch their ideas + get feed back from the class. 
+* Pair project proposal - slide deck including:
+  * Site / App Concept
+  * Wireframe
+  * Basic site map
+  * Design strategy
+  * Tools (libraries, functions etc.) y'all plan to utilize
+  * Both members of the team have to speak to some points of the process. 
