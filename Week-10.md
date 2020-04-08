@@ -1,7 +1,8 @@
 ##### Class 19 - Wednesday April  8
 * Discuss Medium is the Message Sites
 * Intro to JQuery
-* Pair programming exercise
+* Intro pair programming project
+
 ##### McLuhan Responses:
 * Ty - [website](https://tywenrick3.github.io/week_09_response/index.html)
 * Julia - [reading response](https://juliaykimm.github.io/week10/readingResponse.html)
