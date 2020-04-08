@@ -19,6 +19,10 @@
 * Thomas - [Reading Response](https://tk2325.github.io)
 * Erin - [Reading Response](https://ec3136.github.io/mcluhan/)
 
+##### Assignment:
+* Start thinking of ideas for a pair programming project. It can be a web app, net art piece, whatever you want!
+* If there are folks who want to work together please let me know via email or message me on slack.
+
 ##### Reading:
 * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
 * [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) - Tim O'Reily +  John Battelle, 2009
