@@ -1,5 +1,6 @@
 ##### Class 19 - Wednesday April  8
-* Collaborative Drawing Session... McLuhan 2
+* Collaborative Drawing Session: 
+  * "There is no inevitability as long as there is a willingness to contemplate what is happening..."
 * Discuss Medium is the Message Sites
 * Web 2.0
 * Intro to JQuery
