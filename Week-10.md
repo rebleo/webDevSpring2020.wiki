@@ -1,5 +1,6 @@
 ##### Class 19 - Wednesday April  8
 * Discuss Medium is the Message Sites
+* Web 2.0
 * Intro to JQuery
 * Intro pair programming project
 
