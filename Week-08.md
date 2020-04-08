@@ -4,7 +4,7 @@
 * Work on midterm projects
 
 ##### Midterm Presentations in this order:
-01. Joel
+01. Joel - [Midterm](https://signature2022.github.io/RMTP1.html) - [Midterm Presentation]
 02. Joan - [Midterm Presentation](https://jhuang3047.github.io/MidtermPresentation/MidtermPresentation.html) - [Midterm](https://jhuang3047.github.io/Midterm/Midterm.html)
 03. Aadi - [Midterm](https://aerofuzz.github.io/midterm.html)
 04. Zuhao - [Midterm](https://Andrew6324.github.io/week08/Midterm_project_3.0/loading.html) | [Slides](https://docs.google.com/presentation/d/1Zw9ZXJmjG8ih2W_ENjCNFNWE7HpA8cjafuA2EPBDJpA/edit?usp=sharing) | [PDF](https://Andrew6324.github.io/week08/Midterm_Presentation.pdf)
