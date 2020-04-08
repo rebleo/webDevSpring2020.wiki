@@ -1,4 +1,5 @@
 ##### Class 19 - Wednesday April  8
+* Collaborative Drawing Session... McLuhan 2
 * Discuss Medium is the Message Sites
 * Web 2.0
 * Intro to JQuery
