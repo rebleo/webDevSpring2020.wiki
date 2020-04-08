@@ -4,7 +4,7 @@
 * Discuss Medium is the Message Sites
 * Web 2.0
 * Intro to JQuery
-* Intro pair programming project
+* Intro to [pair programming project](https://github.com/rebleo/webDevSpring2020/wiki/Week-10#assignment-pair-programming-project)
 
 ##### McLuhan Responses:
 * Ty - [website](https://tywenrick3.github.io/week_09_response/index.html)
