@@ -18,6 +18,7 @@
 * Shakthi - [Reading Response](https://areum-fanny.github.io/week10/index.html)
 * Zuhao - [Reading Response](https://Andrew6324.github.io/week10/index.html)
 * Thomas - [Reading Response](https://tk2325.github.io)
+* Erin - [Reading Response](https://ec3136.github.io/mcluhan/)
 
 ##### Reading:
 * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reily, 2005
