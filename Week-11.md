@@ -5,8 +5,8 @@
 * Intro to JQuery
 * Pair programming studio
 
-##### Assignment: Pair programming project
-This is an exercise in pair programming + rapid prototyping. Come up with ideas for a site / app to be built using JQuery. Be prepared to spend time on Monday working with your partner + creating a collaborative project pitch presentation. On Wednesday pairs will pitch their ideas + get feedback from the class. You will then have the rest of Wednesday to work with your partner + check in with Rebecca. We can also use this time to do optional one-on-one check-ins. You'll present + critique each pair's projects on Monday the 20th.
+##### [Assignment: Pair programming project](https://github.com/rebleo/webDevSpring2020/tree/master/week11)
+
 ###### For Wednesday: project proposal - slide deck including:
   * Site / App Concept
   * Wireframe
@@ -18,6 +18,8 @@ This is an exercise in pair programming + rapid prototyping. Come up with ideas 
 
 
 ##### Class 19 - Wednesday April 15
+* Pair presentation proposals + discussion
+* Pair programming studio
 
 ##### Pair Projects Proposals:
 * Thomas + Zuhao
