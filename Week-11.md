@@ -20,10 +20,13 @@ This is an exercise in pair programming + rapid prototyping. Come up with ideas 
 ##### Class 19 - Wednesday April 15
 
 ##### Pair Projects Proposals:
+* Thomas + Zuhao
+* Alex + MJ
+* Clare + Erin
+* Joey + Yuchen
+* Curtis + Joan
 * Josephine + Julia
 * Neha + Greg
-*
-*
 
 ##### Optional Readings of Interest:
 * [Understanding Comics](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud, 1993
