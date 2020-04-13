@@ -21,7 +21,7 @@ This is an exercise in pair programming + rapid prototyping. Come up with ideas 
 
 ##### Pair Projects Proposals:
 * Josephine + Julia
-* 
+* Neha + Greg
 *
 *
 
