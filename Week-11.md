@@ -29,6 +29,7 @@
 * Curtis + Joan
 * Josephine + Julia
 * Neha + Greg
+* Ty - [prez](https://docs.google.com/presentation/d/1Fpf7V_IAyaJfWZn15fdBrBCwSPlTzk8FHbnwCv-ol9Y/edit?usp=sharing)
 
 ##### Optional Readings of Interest:
 * [Understanding Comics](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud, 1993
