@@ -2,4 +2,4 @@
 Pair programming studio. You'll spend class working on your project with your partner.
 
 ##### Class 19 - Wednesday April 22
-* 
+* Pair project testing + critique
