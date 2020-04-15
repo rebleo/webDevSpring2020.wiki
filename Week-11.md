@@ -28,7 +28,7 @@
 * Joey + Yuchen
 * Curtis + Joan
 * Josephine + Julia
-* Neha + Greg
+* Neha + Greg - [Jungle Music Maker](https://docs.google.com/presentation/d/1g5QTd7CqwdZ05G_ArjZIer7twv3NfJe9fwwYP1HLLhY/edit?usp=sharing)
 * Ty - [prez](https://docs.google.com/presentation/d/1Fpf7V_IAyaJfWZn15fdBrBCwSPlTzk8FHbnwCv-ol9Y/edit?usp=sharing)
 
 ##### Optional Readings of Interest:
