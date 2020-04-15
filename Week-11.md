@@ -22,7 +22,7 @@
 * Pair programming studio
 
 ##### Pair Projects Proposals:
-* Thomas + Zuhao
+* Thomas + Zuhao [Web Photo Edit](https://docs.google.com/presentation/d/1DE7aPIa2aB2ilxoxEq9F8Ayd3SLOdBQ9cD3Mhqd04v0/edit?usp=sharing)
 * Alex + MJ [Online Food Chain](https://docs.google.com/presentation/d/1w7wjwbkZTqtHqvsHIleYnDlNvsopSUfZKx9vmmtGUhs/edit?usp=sharing)
 * Clare + Erin [Project Proposal](https://ec3136.github.io/Assignment9/)
 * Joey + Yuchen [Pizza Proposal](https://docs.google.com/presentation/d/1P5LFAxDZ50XY2DvJkICfnY6Yv1vp4Qmj_xHUm3-lcVk/edit?usp=sharing)
