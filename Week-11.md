@@ -27,7 +27,7 @@
 * Clare + Erin
 * Joey + Yuchen [Pizza Proposal](https://docs.google.com/presentation/d/1P5LFAxDZ50XY2DvJkICfnY6Yv1vp4Qmj_xHUm3-lcVk/edit?usp=sharing)
 * Curtis + Joan [How Smart Are You](https://jhuang3047.github.io/HowSmartAreYou/proposal.html)
-* Josephine + Julia
+* Josephine + Julia [game](https://docs.google.com/presentation/d/1-sDLS0TSPU9zZ4eQjgcieGeklOe67T3wz8H8SlEKNyU/edit?usp=sharing)
 * Neha + Greg - [Jungle Music Maker](https://docs.google.com/presentation/d/1g5QTd7CqwdZ05G_ArjZIer7twv3NfJe9fwwYP1HLLhY/edit?usp=sharing)
 * Ty - [prez](https://docs.google.com/presentation/d/1Fpf7V_IAyaJfWZn15fdBrBCwSPlTzk8FHbnwCv-ol9Y/edit?usp=sharing)
 
