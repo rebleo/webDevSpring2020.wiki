@@ -25,7 +25,7 @@
 * Thomas + Zuhao
 * Alex + MJ
 * Clare + Erin
-* Joey + Yuchen
+* Joey + Yuchen [Pizza Proposal](https://docs.google.com/presentation/d/1P5LFAxDZ50XY2DvJkICfnY6Yv1vp4Qmj_xHUm3-lcVk/edit?usp=sharing)
 * Curtis + Joan [How Smart Are You](https://jhuang3047.github.io/HowSmartAreYou/proposal.html)
 * Josephine + Julia
 * Neha + Greg - [Jungle Music Maker](https://docs.google.com/presentation/d/1g5QTd7CqwdZ05G_ArjZIer7twv3NfJe9fwwYP1HLLhY/edit?usp=sharing)
