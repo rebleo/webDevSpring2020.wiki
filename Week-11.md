@@ -24,7 +24,7 @@
 ##### Pair Projects Proposals:
 * Thomas + Zuhao
 * Alex + MJ [Online Food Chain](https://docs.google.com/presentation/d/1w7wjwbkZTqtHqvsHIleYnDlNvsopSUfZKx9vmmtGUhs/edit?usp=sharing)
-* Clare + Erin
+* Clare + Erin [Project Proposal](https://ec3136.github.io/Assignment9/)
 * Joey + Yuchen [Pizza Proposal](https://docs.google.com/presentation/d/1P5LFAxDZ50XY2DvJkICfnY6Yv1vp4Qmj_xHUm3-lcVk/edit?usp=sharing)
 * Curtis + Joan [How Smart Are You](https://jhuang3047.github.io/HowSmartAreYou/proposal.html)
 * Josephine + Julia [game](https://docs.google.com/presentation/d/1-sDLS0TSPU9zZ4eQjgcieGeklOe67T3wz8H8SlEKNyU/edit?usp=sharing)
