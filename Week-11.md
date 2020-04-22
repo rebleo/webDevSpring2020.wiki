@@ -30,6 +30,7 @@
 * Josephine + Julia [game](https://docs.google.com/presentation/d/1-sDLS0TSPU9zZ4eQjgcieGeklOe67T3wz8H8SlEKNyU/edit?usp=sharing)
 * Neha + Greg - [Jungle Music Maker](https://docs.google.com/presentation/d/1g5QTd7CqwdZ05G_ArjZIer7twv3NfJe9fwwYP1HLLhY/edit?usp=sharing)
 * Ty - [prez](https://docs.google.com/presentation/d/1Fpf7V_IAyaJfWZn15fdBrBCwSPlTzk8FHbnwCv-ol9Y/edit?usp=sharing)
+* Aadi - [Draw Proposal](https://docs.google.com/presentation/d/17EUZkK6jBzkzXGwy7XSnHpCnClCUAMSQPURDxnCyIYw/edit?usp=sharing)
 
 ##### Optional Readings of Interest:
 * [Understanding Comics](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud, 1993
