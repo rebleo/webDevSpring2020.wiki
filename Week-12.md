@@ -6,5 +6,5 @@ Pair programming studio. You'll spend class working on and user testing your pro
 
 ##### Pair Programming Projects:
 Post a link before class on Monday morning. AND you HAVE to come up with a thoughtful and/or catchy title for the project!
-* [Julia & Josephine]-Don't Leave the Light Blue Road!(https://jokamanlee.github.io/mainWeb/maze/maze1.html)
+* Julia & Josephine-[Don't Leave the Light Blue Road!](https://jokamanlee.github.io/mainWeb/maze/maze1.html)
 * group 2
