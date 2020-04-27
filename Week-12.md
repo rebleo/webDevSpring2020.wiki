@@ -14,4 +14,4 @@ Post a link before class on Monday morning. AND you HAVE to come up with a thoug
 * Joan & Curtis - [How Smart Are You 1](https://jhuang3047.github.io/smart/index.html)
 -[How Smart Are You 2](https://jhuang3047.github.io/PairProgramming/Start.html)
 * Erin & Clare - [Adventure Game](https://ec3136.github.io/mystery/startingpage/)
-* Thomas & Zuhao - [Photoediting-and-Chill](https://tk2325.github.io/photo-edit/index.html)
+* Thomas & Zuhao - [photo editing & chill](https://tk2325.github.io/photo-edit/index.html)
