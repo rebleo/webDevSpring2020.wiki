@@ -10,4 +10,4 @@ Post a link before class on Monday morning. AND you HAVE to come up with a thoug
 * group 2
 * Ty-[Tic Tac Two Players](https://tywenrick3.github.io/tictactoe/index.html)
 * Aadi-[Whatever You Can Imagine](https://aerofuzz.github.io/draw/)
-* Mj & Alex - [The Circle Of Life](https://alexduan8.github.io/foodweb/foodweb.html)
+* Alex & Mj - [The Circle Of Life](https://alexduan8.github.io/foodweb/foodweb.html)
