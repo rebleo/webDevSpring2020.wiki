@@ -11,5 +11,5 @@ Post a link before class on Monday morning. AND you HAVE to come up with a thoug
 * Aadi-[Whatever You Can Imagine](https://aerofuzz.github.io/draw/)
 * Mj & Alex - [The Circle Of Life](https://alexduan8.github.io/foodweb/foodweb.html)
 * Greg & Neha - [Jungle Music Maker](https://gdrigo.github.io/webDev/songMaker/index.html)
-*Joan & Curtis - [How Smart Are You 1](https://jhuang3047.github.io/smart/index.html)
+* Joan & Curtis - [How Smart Are You 1](https://jhuang3047.github.io/smart/index.html)
 -[How Smart Are You 2](https://jhuang3047.github.io/PairProgramming/Start.html)
