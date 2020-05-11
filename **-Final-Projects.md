@@ -3,3 +3,4 @@
 * Julia - [food blog](https://juliaykimm.github.io/foodBlog/main.html)
 * Joan - [My portfolio](https://jhuang3047.github.io/website/index.html)
 * Erin - [Guitar Simulator](https://ec3136.github.io/final-version-2/)
+* Clare - [adventure](https://clareccoyne.github.io/adventure.html)
