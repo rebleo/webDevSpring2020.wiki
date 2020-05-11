@@ -51,7 +51,7 @@
 * Neha - [My Webpage!](https://neha-vasu.github.io/overall/Week2ReadingResponse.html)
 * Matt - [My Webpage](https://mag917.github.io/webdev/week02)
 * Curtis - [My Webpage](https://curtispak.github.io/Week02/index.html)
-* Gregoire - [My Webpage](https://gdrigo.github.io/webdev/weekTwo/AssignmentTwo/)
+* Gregoire - [My Webpage](https://gdrigo.github.io/webDev/weekTwo/)
 * Yuchen - [My WebPage](https://doveliyuchen.github.io/week02/reading-response)
 * Shakthi - [My Webpage](https://areum-fanny.github.io/week02/index.html)
 * Zuhao - [My Webpage](https://Andrew6324.github.io/week02/homework.html)
