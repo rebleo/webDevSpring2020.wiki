@@ -5,4 +5,4 @@
 * Erin - [Guitar Simulator](https://ec3136.github.io/final-version-2/)
 * Clare - [adventure](https://clareccoyne.github.io/adventure.html)
 * Zuhao - [Portfolio](https://Andrew6324.github.io/Final_project_2.0/homepage.html)
-* Ty - [base todo list](https://tywenrick3.github.io/todoList/index.html)  [updated midterm page with todolist](https://tywenrick3.github.io/week_08/todoList.html)
+* Ty - [todo list](https://tywenrick3.github.io/todoList/index.html) -- [updated midterm w/todolist](https://tywenrick3.github.io/week_08/todoList.html)
