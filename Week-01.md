@@ -35,7 +35,7 @@
 * Ty - [my html and webpage](https://docs.google.com/document/d/1jQePywMSRNy6QdGhk4AG3gR_b_XQCU5DGUslET4oJpk/edit?usp=sharing)
 * Thomas - [my html + webpage](https://tk2325.github.io/readingResponseOne/index.html)
 * Shakthi - [My HTML & Webpage](https://twitter.com/ShakthiShrree/status/1224048187083759622)
-* Gregoire - [My HTML + Webpage](gdrigo.github.io/webDev/weekOne/)
+* Gregoire - [My HTML + Webpage](https://gdrigo.github.io/webDev/weekOne/)
 * Clare - [my html + webpage](https://docs.google.com/document/d/1xraK8JDxT8M7hvTlqhIFjYmQy1JQCQkmD4MRU16cSao/edit)
 * Matt - [My HTML](https://imgur.com/a/5WRFT22) + [Webpage](https://mag917.github.io/webdev/week1/index.html)
 * Zuhao - [My HTML + Webpage](https://drive.google.com/drive/folders/1Zenn3m93uK9_p0CvbX79d0OLMyxh5jAb?usp=sharing)
