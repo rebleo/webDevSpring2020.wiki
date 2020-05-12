@@ -9,3 +9,4 @@
 * Neha - [Frooty Feelings](https://neha-vasu.github.io/overall/final/index.html)
 * Josephine - [Four Seasons](https://jokamanlee.github.io/mainWeb/FInal/Fall.html)
 * MJ - [About Time](https://mj2360.github.io/Midterm/about-time.html)
+* Greg - [It's Life!](https://gdrigo.github.io/webDev/final/)
