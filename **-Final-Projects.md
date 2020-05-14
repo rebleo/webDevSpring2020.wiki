@@ -13,4 +13,4 @@
 * Greg - [It's Life!](https://gdrigo.github.io/webDev/final/)
 * Alex - [Press To Sleep](https://alexduan8.github.io/Final/Final.html)
 * Aadi - [Flight on Mars](https://aerofuzz.github.io/marsflight/)
-* Shakthi - [Crazy Cats](https://areum-fanny.github.io/Crazy Cats/index.html)
+* Shakthi - [Crazy Cats](https://areum-fanny.github.io/CrazyCats/index.html)
