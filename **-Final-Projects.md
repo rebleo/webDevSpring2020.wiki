@@ -13,5 +13,4 @@
 * Curtis - [Stressball](https://curtispak.github.io/final/index.html)
 * Greg - [It's Life!](https://gdrigo.github.io/webDev/final/)
 * Alex - [Press To Sleep](https://alexduan8.github.io/Final/Final.html)
-* Aadi - [Flight on Mars](https://aerofuzz.github.io/marsflight/)
 * Shakthi - [Crazy Cats](https://areum-fanny.github.io/Crazycats/index.html)
